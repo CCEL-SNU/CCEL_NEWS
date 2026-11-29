@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T08:01:56.291313",
-  "date": "2026-11-29",
-  "total_papers": 1573,
+  "generated_at": "2026-11-30T08:05:00.314640",
+  "date": "2026-11-30",
+  "total_papers": 1576,
   "ccel_papers": 110,
   "weekly_digest": {
     "sections": [],
@@ -203,7 +203,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:35.444371"
+        "generated_at": "2026-11-30T08:02:41.737878"
       },
       "digest_yearly": {
         "depth": "light",
@@ -216,7 +216,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:37.926348"
+        "generated_at": "2026-11-30T08:02:44.251555"
       },
       "digest_3year": {
         "depth": "full",
@@ -229,7 +229,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:40.763608"
+        "generated_at": "2026-11-30T08:02:47.117567"
       }
     },
     "norskov": {
@@ -243,7 +243,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:42.765348"
+        "generated_at": "2026-11-30T08:02:49.119941"
       },
       "digest_yearly": {
         "depth": "light",
@@ -256,7 +256,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:43.247267"
+        "generated_at": "2026-11-30T08:02:49.594125"
       },
       "digest_3year": {
         "depth": "light",
@@ -269,7 +269,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:45.714744"
+        "generated_at": "2026-11-30T08:02:52.070791"
       }
     },
     "persson": {
@@ -289,7 +289,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:48.187560"
+        "generated_at": "2026-11-30T08:02:54.538417"
       },
       "digest_yearly": {
         "depth": "light",
@@ -302,7 +302,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:50.658737"
+        "generated_at": "2026-11-30T08:02:57.034266"
       },
       "digest_3year": {
         "depth": "full",
@@ -315,7 +315,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:53.509575"
+        "generated_at": "2026-11-30T08:02:59.886309"
       }
     },
     "curtarolo": {
@@ -329,7 +329,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:55.510747"
+        "generated_at": "2026-11-30T08:03:01.888055"
       },
       "digest_yearly": {
         "depth": "light",
@@ -342,7 +342,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:55.992030"
+        "generated_at": "2026-11-30T08:03:02.367268"
       },
       "digest_3year": {
         "depth": "full",
@@ -355,7 +355,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T07:59:58.746314"
+        "generated_at": "2026-11-30T08:03:05.145877"
       }
     },
     "ceriotti": {
@@ -375,7 +375,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:01.223217"
+        "generated_at": "2026-11-30T08:03:07.624666"
       },
       "digest_yearly": {
         "depth": "full",
@@ -388,7 +388,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:03.964467"
+        "generated_at": "2026-11-30T08:03:10.407157"
       },
       "digest_3year": {
         "depth": "full",
@@ -401,7 +401,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:06.778257"
+        "generated_at": "2026-11-30T08:03:13.305510"
       }
     },
     "csanyi": {
@@ -421,7 +421,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:09.263205"
+        "generated_at": "2026-11-30T08:03:15.792725"
       },
       "digest_yearly": {
         "depth": "light",
@@ -434,7 +434,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:11.743106"
+        "generated_at": "2026-11-30T08:03:18.265405"
       },
       "digest_3year": {
         "depth": "full",
@@ -447,7 +447,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:14.533147"
+        "generated_at": "2026-11-30T08:03:21.081379"
       }
     },
     "vonlilienfeld": {
@@ -461,7 +461,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:16.535481"
+        "generated_at": "2026-11-30T08:03:23.082718"
       },
       "digest_yearly": {
         "depth": "light",
@@ -474,7 +474,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:17.010227"
+        "generated_at": "2026-11-30T08:03:23.545015"
       },
       "digest_3year": {
         "depth": "light",
@@ -487,7 +487,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:19.531496"
+        "generated_at": "2026-11-30T08:03:26.065735"
       }
     },
     "behler": {
@@ -507,7 +507,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:21.998643"
+        "generated_at": "2026-11-30T08:03:28.532410"
       },
       "digest_yearly": {
         "depth": "light",
@@ -520,7 +520,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:24.468186"
+        "generated_at": "2026-11-30T08:03:30.989725"
       },
       "digest_3year": {
         "depth": "full",
@@ -533,7 +533,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:27.259815"
+        "generated_at": "2026-11-30T08:03:33.796786"
       }
     },
     "kozinsky": {
@@ -553,7 +553,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:29.712882"
+        "generated_at": "2026-11-30T08:03:36.267831"
       },
       "digest_yearly": {
         "depth": "light",
@@ -566,7 +566,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:32.193222"
+        "generated_at": "2026-11-30T08:03:38.732716"
       },
       "digest_3year": {
         "depth": "full",
@@ -579,7 +579,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:35.009209"
+        "generated_at": "2026-11-30T08:03:41.552329"
       }
     },
     "ong": {
@@ -593,7 +593,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:37.010713"
+        "generated_at": "2026-11-30T08:03:43.553964"
       },
       "digest_yearly": {
         "depth": "light",
@@ -606,7 +606,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:37.466822"
+        "generated_at": "2026-11-30T08:03:44.033414"
       },
       "digest_3year": {
         "depth": "light",
@@ -619,7 +619,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:39.961077"
+        "generated_at": "2026-11-30T08:03:46.558108"
       }
     },
     "schutt": {
@@ -633,14 +633,14 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:41.962697"
+        "generated_at": "2026-11-30T08:03:48.559687"
       },
       "digest_yearly": {
         "depth": "empty",
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:41.962697"
+        "generated_at": "2026-11-30T08:03:48.559687"
       },
       "digest_3year": {
         "depth": "light",
@@ -653,7 +653,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:42.432470"
+        "generated_at": "2026-11-30T08:03:48.991573"
       }
     },
     "aspuruguzik": {
@@ -673,7 +673,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:44.900845"
+        "generated_at": "2026-11-30T08:03:51.430244"
       },
       "digest_yearly": {
         "depth": "full",
@@ -686,7 +686,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:47.696667"
+        "generated_at": "2026-11-30T08:03:54.209219"
       },
       "digest_3year": {
         "depth": "full",
@@ -699,27 +699,21 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:50.520796"
+        "generated_at": "2026-11-30T08:03:57.029869"
       }
     },
     "kulik": {
       "group_name": "Kulik",
       "pi": "Heather Kulik",
-      "paper_count_monthly": 1,
+      "paper_count_monthly": 0,
       "paper_count_yearly": 23,
       "paper_count_3year": 84,
       "digest_monthly": {
-        "depth": "light",
-        "parse_failed": true,
+        "depth": "empty",
         "hot_issues": [],
-        "sections": [
-          {
-            "title": "AI 요약을 불러오지 못했습니다",
-            "content": "「Kulik (최근 1개월)」digest 생성 중 Gemini API 응답이 없었습니다. API 키, 네트워크, 할당량을 확인한 뒤 다시 실행하세요."
-          }
-        ],
+        "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:52.998272"
+        "generated_at": "2026-11-30T08:03:59.032413"
       },
       "digest_yearly": {
         "depth": "light",
@@ -732,7 +726,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:55.450828"
+        "generated_at": "2026-11-30T08:03:59.509759"
       },
       "digest_3year": {
         "depth": "full",
@@ -745,7 +739,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:00:58.302918"
+        "generated_at": "2026-11-30T08:04:02.344147"
       }
     },
     "kimjihan": {
@@ -759,7 +753,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:00.304125"
+        "generated_at": "2026-11-30T08:04:04.345737"
       },
       "digest_yearly": {
         "depth": "light",
@@ -772,7 +766,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:00.765815"
+        "generated_at": "2026-11-30T08:04:04.826046"
       },
       "digest_3year": {
         "depth": "full",
@@ -785,7 +779,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:03.592183"
+        "generated_at": "2026-11-30T08:04:07.613900"
       }
     },
     "schwalbekoda": {
@@ -799,7 +793,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:05.594073"
+        "generated_at": "2026-11-30T08:04:09.616044"
       },
       "digest_yearly": {
         "depth": "light",
@@ -812,7 +806,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:06.056027"
+        "generated_at": "2026-11-30T08:04:10.073223"
       },
       "digest_3year": {
         "depth": "light",
@@ -825,13 +819,13 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:08.535457"
+        "generated_at": "2026-11-30T08:04:12.535885"
       }
     },
     "unke": {
       "group_name": "Unke",
       "pi": "Oliver T. Unke",
-      "paper_count_monthly": 2,
+      "paper_count_monthly": 1,
       "paper_count_yearly": 9,
       "paper_count_3year": 20,
       "digest_monthly": {
@@ -845,7 +839,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:10.982152"
+        "generated_at": "2026-11-30T08:04:15.013916"
       },
       "digest_yearly": {
         "depth": "light",
@@ -858,7 +852,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:13.446789"
+        "generated_at": "2026-11-30T08:04:17.460763"
       },
       "digest_3year": {
         "depth": "light",
@@ -871,7 +865,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:15.919256"
+        "generated_at": "2026-11-30T08:04:19.933454"
       }
     },
     "gasteiger": {
@@ -885,14 +879,14 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:17.920816"
+        "generated_at": "2026-11-30T08:04:21.935903"
       },
       "digest_yearly": {
         "depth": "empty",
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:17.920816"
+        "generated_at": "2026-11-30T08:04:21.935903"
       },
       "digest_3year": {
         "depth": "light",
@@ -905,7 +899,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:18.375101"
+        "generated_at": "2026-11-30T08:04:22.418918"
       }
     },
     "zitnick": {
@@ -919,7 +913,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:20.376556"
+        "generated_at": "2026-11-30T08:04:24.421517"
       },
       "digest_yearly": {
         "depth": "light",
@@ -932,7 +926,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:20.840021"
+        "generated_at": "2026-11-30T08:04:24.873209"
       },
       "digest_3year": {
         "depth": "light",
@@ -945,7 +939,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:23.317522"
+        "generated_at": "2026-11-30T08:04:27.330733"
       }
     },
     "hammer": {
@@ -959,7 +953,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:25.318853"
+        "generated_at": "2026-11-30T08:04:29.331970"
       },
       "digest_yearly": {
         "depth": "light",
@@ -972,7 +966,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:25.780979"
+        "generated_at": "2026-11-30T08:04:29.788779"
       },
       "digest_3year": {
         "depth": "light",
@@ -985,7 +979,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:28.237474"
+        "generated_at": "2026-11-30T08:04:32.250408"
       }
     },
     "goddard": {
@@ -999,7 +993,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:30.238941"
+        "generated_at": "2026-11-30T08:04:34.252986"
       },
       "digest_yearly": {
         "depth": "light",
@@ -1012,7 +1006,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:30.714619"
+        "generated_at": "2026-11-30T08:04:34.723593"
       },
       "digest_3year": {
         "depth": "full",
@@ -1025,7 +1019,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:33.542414"
+        "generated_at": "2026-11-30T08:04:37.573833"
       }
     },
     "nazar": {
@@ -1039,7 +1033,7 @@
         "hot_issues": [],
         "sections": [],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:35.544155"
+        "generated_at": "2026-11-30T08:04:39.575905"
       },
       "digest_yearly": {
         "depth": "light",
@@ -1052,7 +1046,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:36.003367"
+        "generated_at": "2026-11-30T08:04:40.034986"
       },
       "digest_3year": {
         "depth": "full",
@@ -1065,7 +1059,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:38.799023"
+        "generated_at": "2026-11-30T08:04:42.835338"
       }
     },
     "ceder": {
@@ -1085,7 +1079,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:41.257952"
+        "generated_at": "2026-11-30T08:04:45.312321"
       },
       "digest_yearly": {
         "depth": "light",
@@ -1098,7 +1092,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:43.712976"
+        "generated_at": "2026-11-30T08:04:47.776854"
       },
       "digest_3year": {
         "depth": "full",
@@ -1111,7 +1105,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:46.499035"
+        "generated_at": "2026-11-30T08:04:50.579666"
       }
     },
     "rignanese": {
@@ -1131,7 +1125,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:49.005688"
+        "generated_at": "2026-11-30T08:04:53.038909"
       },
       "digest_yearly": {
         "depth": "light",
@@ -1144,7 +1138,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:51.456481"
+        "generated_at": "2026-11-30T08:04:55.489558"
       },
       "digest_3year": {
         "depth": "full",
@@ -1157,7 +1151,7 @@
           }
         ],
         "notable_papers": [],
-        "generated_at": "2026-11-29T08:01:54.265635"
+        "generated_at": "2026-11-30T08:04:58.287845"
       }
     }
   },
@@ -1296,7 +1290,6 @@
       ],
       "category": "dft",
       "relevance": 50,
-      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -1316,6 +1309,26 @@
       ],
       "category": "dft",
       "relevance": 50,
+      "ccel": false
+    },
+    {
+      "source": "Science",
+      "doi": "10.1126/science.ael9361",
+      "title": "Genomic data need a stronger equity framework",
+      "authors": [],
+      "authors_str": "Gideon Erkenswick, Mrinalini Watsa, Elena Kazamia, Oliver A. Ryder, and Liliana Cortés Ortiz",
+      "abstract": "Science, Volume 394, Issue 6827, Page 949-949, November 2026.",
+      "date": "2026-11-26",
+      "url": "https://www.science.org/doi/abs/10.1126/science.ael9361?af=R",
+      "pdf_url": null,
+      "open_access": false,
+      "summary": "Science, Volume 394, Issue 6827, Page 949-949, November 2026.",
+      "categories": [
+        "dft"
+      ],
+      "category": "dft",
+      "relevance": 50,
+      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -1538,7 +1551,6 @@
       ],
       "category": "dft",
       "relevance": 50,
-      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -1558,6 +1570,26 @@
       ],
       "category": "dft",
       "relevance": 50,
+      "ccel": false
+    },
+    {
+      "source": "Advanced Energy Materials",
+      "doi": "10.1002/aenm.71743",
+      "title": "Al‐Induced Cu2+‐Cu+ Polarization in Ampere‐Level Waste‐Treating‐Waste Electrocatalysis for Concurrent CO2‐to‐C2 Production and Plastic Upcycling (Adv. Energy Mater. 44/2026)",
+      "authors": [],
+      "authors_str": "Feng Ming Yap, \nJian Yiing Loh, \nElton Song‐Zhe Mah, \nShaoyu Yuan, \nXianhai Zeng, \nWee‐Jun Ong",
+      "abstract": "Advanced Energy Materials, Volume 16, Issue 44, 25 November 2026.",
+      "date": "2026-11-25",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71743?af=R",
+      "pdf_url": null,
+      "open_access": false,
+      "summary": "Advanced Energy Materials, Volume 16, Issue 44, 25 November 2026.",
+      "categories": [
+        "dft"
+      ],
+      "category": "dft",
+      "relevance": 50,
+      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -2476,7 +2508,6 @@
       ],
       "category": "dft",
       "relevance": 50,
-      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -2506,7 +2537,6 @@
       ],
       "category": "dft",
       "relevance": 50,
-      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -2733,6 +2763,26 @@
       ],
       "category": "dft",
       "relevance": 50,
+      "ccel": false
+    },
+    {
+      "source": "Advanced Energy Materials",
+      "doi": "10.1002/aenm.71854",
+      "title": "Investigation of Structure‐Property‐Performance Relationships of Binders in Graphitic Negative Electrodes for Lithium Ion Batteries on the Example of Systematically Modified Xanthan",
+      "authors": [],
+      "authors_str": "Simon Albers, \nMarilia Horn, \nJannis Broeker, \nNils Spekkers, \nNils Flothkötter, \nJohannes Kasnatscheew, \nMartin Winter, \nJochen Schmid, \nDominik Voigt",
+      "abstract": "Advanced Energy Materials, EarlyView.",
+      "date": "2026-11-23",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71854?af=R",
+      "pdf_url": null,
+      "open_access": false,
+      "summary": "Advanced Energy Materials, EarlyView.",
+      "categories": [
+        "dft"
+      ],
+      "category": "dft",
+      "relevance": 50,
+      "relevance_reason": "",
       "ccel": false
     },
     {
@@ -6879,7 +6929,7 @@
       "authors_str": "Khaled Kahouli; Winfried Ripken; Stefan Gugler; Oliver T. Unke; Klaus‐Robert Müller et al.",
       "abstract": "Diffusion models have been widely adopted as a powerful generative framework across numerous scientific domains, yet their inherently iterative sampling process remains a significant computational bottleneck. While this is typically mitigated by reducing the number of reverse diffusion steps, sample quality becomes highly sensitive to the chosen noise schedule, i.e. the manner in which noise is introduced and the signal is reduced at each step. Although prior work has improved on the original variance-preserving and variance-exploding schedules, these approaches passively adjust the total variance, without direct independent control over it. In this work, we propose a novel total-variance/signal-to-noise-ratio disentangled framework, where total variance (TV) and signal-to-noise-ratio (SNR) can be controlled independently. Our approach reveals that schedules with exponentially exploding TV can be consistently improved by adopting a constant TV schedule while preserving the underlying SNR schedule. Furthermore, we demonstrate that generalizing the SNR schedule of optimal transport flow matching significantly enhances generation efficiency. Crucially, these gains remain consistent across various reverse diffusion solvers and reduce the search space to two independent and interpretable parameters, enabling fast and robust sampling for complex scientific applications, such as molecular structure generation.",
       "date": "2026-10-30",
-      "citations": 5,
+      "citations": 6,
       "pdf_url": "https://iopscience.iop.org/article/10.1088/2632-2153/aeb69d/pdf",
       "url": "https://doi.org/10.1088/2632-2153/aeb69d",
       "open_access": true,
@@ -7148,7 +7198,7 @@
         "Clare P. Grey"
       ],
       "authors_str": "Matthew L. Evans; Joshua D. Bocarsly; Benjamin Charmes; Ben E. Smith; Gian‐Marco Rignanese et al.",
-      "abstract": "datalab is an open-source laboratory data management platform for chemical and material sciences, consisting of a Python web server, user-friendly Vue.js web app, and an associated ecosystem of plugins and tools.It is designed to be deployed at the level of a research group or consortium, providing functionality to track samples and their connections through the entire research lifecycle.In doing so, datalab seeks to enable FAIR (Findable, Accessible, Interoperable, and Reusable) (Scheffler et al., 2022;Wilkinson et al., 2016) data workflows while simultaneously saving researchers time and effort in managing and analyzing experiments.",
+      "abstract": "datalab is an open-source laboratory data management platform for chemical and material sciences, consisting of a Python web server, user-friendly Vue.js web app, and an associated ecosystem of plugins and tools. It is designed to be deployed at the level of a research group or consortium, providing functionality to track samples and their connections through the entire research lifecycle. In doing so, datalab seeks to enable FAIR (Findable, Accessible, Interoperable, and Reusable) (Scheffler et al., 2022;Wilkinson et al., 2016) data workflows while simultaneously saving researchers time and effort in managing and analyzing experiments.",
       "date": "2026-10-19",
       "citations": 2,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.10652.pdf",
@@ -9490,7 +9540,7 @@
       "abstract": "We present the vision, scope, and editorial philosophy of , a selective, fully open access journal at the intersection of artificial intelligence, machine learning, and the physical sciences. We reflect on the transformational role of artificial intelligence as an emerging paradigm of science, examine its implications for scientific understanding and practice, and outline editorial standards that will guide this venue as a home for rigorous and impactful research.",
       "date": "2026-07-28",
       "citations": 2,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PRXINTELL.1.010001",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXINTELL.1.010001",
       "url": "https://doi.org/10.1103/prxintell.1.010001",
       "open_access": true,
       "group": "ceriotti",
@@ -10232,7 +10282,7 @@
         "Dominic William Berry"
       ],
       "authors_str": "Mauro E. S. Morales; Lirandë Pira; Philipp Schleich; Kelvin Koor; Pedro C. S. Costa et al.",
-      "abstract": "Given vector b and matrix $A$, solve for vector x such that $A$x=b: this problem of solving linear-algebraic equations is arguably the central task of machine computation. The quantum linear system problem (QLSP) asks whether, given efficient quantum access to $A$ and a state encoding b, a quantum computer can prepare a state encoding the solution.The QLSP has driven extensive algorithmic development since Harrow, Hassidim, and Lloyd (HHL)'s pioneering 2009 algorithm. This review explores quantum algorithmic techniques that have been devised for efficiently tackling the QLSP, with a thorough explanation of HHL and subsequent post-HHL developments.",
+      "abstract": "Given vector b and matrix $A$, solve for vector x such that $A$x=b: this problem of solving linear-algebraic equations is arguably the central task of machine computation. The quantum linear system problem (QLSP) asks whether, given efficient quantum access to $A$ and a state encoding b, a quantum computer can prepare a state encoding the solution. The QLSP has driven extensive algorithmic development since Harrow, Hassidim, and Lloyd (HHL)'s pioneering 2009 algorithm. This review explores quantum algorithmic techniques that have been devised for efficiently tackling the QLSP, with a thorough explanation of HHL and subsequent post-HHL developments.",
       "date": "2026-06-23",
       "citations": 99,
       "pdf_url": "https://arxiv.org/pdf/2411.02522",
@@ -10805,7 +10855,7 @@
         "Michele Ceriotti"
       ],
       "authors_str": "Sofiia Chorna; Jakub Lála; Qianjun Xu; Rose K. Cersonsky; Guillaume Fraux et al.",
-      "abstract": "Chemiscope is an interactive visualization tool for exploring structure-property relationships in molecular and materials datasets (Fraux et al., 2020).It links a map view, e.g. a lowdimensional embedding or property-property scatter plot, to an interactive 3D structure viewer, which streamlines inspection of clusters and outliers by moving between points in feature and property space and the corresponding atomic configurations.",
+      "abstract": "Chemiscope is an interactive visualization tool for exploring structure-property relationships in molecular and materials datasets (Fraux et al., 2020). It links a map view, e.g. a lowdimensional embedding or property-property scatter plot, to an interactive 3D structure viewer, which streamlines inspection of clusters and outliers by moving between points in feature and property space and the corresponding atomic configurations.",
       "date": "2026-06-02",
       "citations": 3,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.10380.pdf",
@@ -12224,7 +12274,7 @@
       "authors_str": "Santiago Morandi; Oliver Loveday; Tim Renningholtz; Sergio Pablo‐García; Rodrigo A. Vargas–Hernández et al.",
       "abstract": "The rationalization of catalytic processes relies on the fundamental understanding of competing reaction mechanisms driving reactants to products. The list of elementary steps composing the reaction networks is proposed based on chemical intuition and evaluated via density functional theory. This approach is limited by the size of the network and disregards alternative paths. Here we present the Catalytic Automated Reaction Evaluator (CARE), a flexible end-to-end framework for heterogeneous catalysis composed of (1) a rule-based reaction network generator, (2) a thermodynamic and kinetic parameter evaluator powered by state-of-the-art machine learning models and (3) a fast microkinetic solver. CARE reproduces the experimental activity trends in methanol decomposition, identifies the selectivity to C 3 products in CO 2 electroreduction and generates the Fischer–Tropsch synthesis mechanism including 370,000 reactions reaching C 6 products. This comprehensive framework enables the exploration of thermal and electrocatalytic reactions previously not amenable to atomistic simulations.",
       "date": "2026-03-19",
-      "citations": 30,
+      "citations": 31,
       "pdf_url": "https://www.nature.com/articles/s44286-026-00361-8.pdf",
       "url": "https://doi.org/10.1038/s44286-026-00361-8",
       "open_access": true,
@@ -15522,7 +15572,7 @@
       "authors_str": "Cher Tian Ser; Han Hao; Sergio Pablo‐García; Kjell Jorner; Shangyu Li et al.",
       "abstract": "The Suzuki-Miyaura cross-coupling reaction is plagued by protodeboronation, an undesirable side reaction with water that consumes the boronic acid derivatives required for the cross-coupling reaction. Meticulous mechanistic studies have previously established protodeboronation to be highly sensitive to the nature of the boronic reagent and reaction conditions. Particularly, the presence of bases, which are essential for the Suzuki-Miyaura coupling, is known to catalyze protodeboronation. However, protodeboronation catalyzed by palladium-phosphine complexes, the benchmark catalyst system for Suzuki-Miyaura cross-coupling, has been understudied compared to its base-catalyzed counterpart. We demonstrate, using automated high-throughput experimentation, comprehensive computational mechanistic analyses and kinetic modeling, that protodeboronation is accelerated by palladium(II) complexes bound to bulky phosphine ligands. While sterically hindered ligands are typically used to facilitate difficult cross-couplings, these ligands can instead paradoxically impede cross-coupling product formation, requiring careful and judicious consideration when choosing ligands for Suzuki-Miyaura cross-couplings.",
       "date": "2025-11-17",
-      "citations": 11,
+      "citations": 12,
       "pdf_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/689ec38e728bf9025e8cfcaa/original/bulky-phosphine-ligands-promote-palladium-catalyzed-protodeboronation.pdf",
       "url": "https://doi.org/10.1021/jacs.5c14153",
       "open_access": true,
@@ -15819,7 +15869,7 @@
       "authors_str": "Ilyes Batatia; Philipp Benner; Yuan Chiang; Alin M. Elena; Dávid Péter Kovács et al.",
       "abstract": "Atomistic simulations of matter, especially those that leverage first-principles (ab initio) electronic structure theory, provide a microscopic view of the world, underpinning much of our understanding of chemistry and materials science. Over the last decade or so, machine-learned force fields have transformed atomistic modeling by enabling simulations of ab initio quality over unprecedented time and length scales. However, early machine-learning (ML) force fields have largely been limited by (i) the substantial computational and human effort required to develop and validate potentials for each particular system of interest and (ii) a general lack of transferability from one chemical system to the next. Here, we show that it is possible to create a general-purpose atomistic ML model, trained on a public dataset of moderate size, that is capable of running stable molecular dynamics for a wide range of molecules and materials. We demonstrate the power of the MACE-MP-0 model-and its qualitative and at times quantitative accuracy-on a diverse set of problems in the physical sciences, including properties of solids, liquids, gases, chemical reactions, interfaces, and even the dynamics of a small protein. The model can be applied out of the box as a starting or \"foundation\" model for any atomistic system of interest and, when desired, can be fine-tuned on just a handful of application-specific data points to reach ab initio accuracy. Establishing that a stable force-field model can cover almost all materials changes atomistic modeling in a fundamental way: experienced users obtain reliable results much faster, and beginners face a lower barrier to entry. Foundation models thus represent a step toward democratizing the revolution in atomic-scale modeling that has been brought about by ML force fields.",
       "date": "2025-11-13",
-      "citations": 1366,
+      "citations": 1369,
       "pdf_url": "https://doi.org/10.1063/5.0297006",
       "url": "https://doi.org/10.1063/5.0297006",
       "open_access": true,
@@ -15925,38 +15975,6 @@
       "category": "ml",
       "relevance": 90,
       "relevance_reason": "기존 DFT 기반 MLP는 액체 물의 밀도 최대점 등 특정 특성 예측에 한계가 있었으며, CCSD(T) 수준의 정확도는 계산 비용 때문에 응축상 시스템에 적용하기 어려웠습니다. 본 논문은 델타-학습 MLP와 국소 상관 근사를 결합하여 CCSD(T) 수준의 정확도를 유지하면서도 응축상 액체 물 시뮬레이션을 일상적으로 수행할 수 있는 실용적인 방법을 제시합니다. 이는 CCEL의 DFT/MLP 연구 분야에서 고정확도 계산을 위한 새로운 접근법을 제공하며, 향후 촉매, 전극 계면 등 다양한 응축상 시스템에 대한 고수준 이론 적용 가능성을 확장한다는 점에서 매우 의미가 있습니다.",
-      "ccel": false
-    },
-    {
-      "source": "arXiv",
-      "openalex_id": "W4416018563",
-      "doi": "10.48550/arxiv.2511.03122",
-      "title": "EGMOF: Efficient Generation of Metal-Organic Frameworks Using a Hybrid Diffusion-Transformer Architecture",
-      "authors": [
-        "Seunghee Han",
-        "Yeonghun Kang",
-        "Bae, Taeun",
-        "Kim, Junho",
-        "Kim, Younghun",
-        "Bernales, Varinia",
-        "Alán Aspuru‐Guzik",
-        "Jihan Kim"
-      ],
-      "authors_str": "Seunghee Han; Yeonghun Kang; Bae, Taeun; Kim, Junho; Kim, Younghun et al.",
-      "abstract": "Designing materials with targeted properties remains challenging due to the vastness of chemical space and the scarcity of property-labeled data. While recent advances in generative models offer a promising way for inverse design, most approaches require large datasets and must be retrained for every new target property. Here, we introduce the EGMOF (Efficient Generation of MOFs), a hybrid diffusion-transformer framework that overcomes these limitations through a modular, descriptor-mediated workflow. EGMOF decomposes inverse design into two steps: (1) a one-dimensional diffusion model (Prop2Desc) that maps desired properties to chemically meaningful descriptors followed by (2) a transformer model (Desc2MOF) that generates structures from these descriptors. This modular hybrid design enables minimal retraining and maintains high accuracy even under small-data conditions. On a hydrogen uptake dataset, EGMOF achieved over 94% validity and 91% hit rate, representing significant improvements of up to 39% in validity and 29% in hit rate compared to existing methods, while remaining effective with only 1,000 training samples. Moreover, our model successfully performed conditional generation across 29 diverse property datasets, including CoREMOF, QMOF, and text-mined experimental datasets, whereas previous models have not. This work presents a data-efficient, generalizable approach to the inverse design of diverse MOFs and highlights the potential of modular inverse design workflows for broader materials discovery.",
-      "date": "2025-11-05",
-      "citations": 6,
-      "pdf_url": "https://arxiv.org/pdf/2511.03122",
-      "url": "https://arxiv.org/abs/2511.03122",
-      "open_access": true,
-      "group": "aspuruguzik",
-      "summary": "본 연구는 방대한 화학 공간과 데이터 부족으로 인한 재료 역설계의 어려움을 극복하기 위해 MOF(금속-유기 골격체) 생성 모델인 EGMOF를 제안합니다. EGMOF는 원하는 물성을 디스크립터로 매핑하는 1D 확산 모델(Prop2Desc)과 디스크립터로부터 구조를 생성하는 트랜스포머 모델(Desc2MOF)의 하이브리드 아키텍처를 사용합니다. 수소 흡착 데이터셋에서 95% 이상의 유효성과 84%의 적중률을 달성하며 기존 방법 대비 유효성 57%, 적중률 14% 향상을 보였고, 1,000개의 훈련 샘플만으로도 효과적이었습니다. 또한, CoREMOF, QMOF 등 29개 물성 데이터셋에서 조건부 생성을 성공적으로 수행하여 데이터 효율적이고 일반화 가능한 MOF 역설계 접근법을 제시했습니다. 이는 다양한 재료 발견을 위한 모듈형 역설계 워크플로우의 잠재력을 보여줍니다.",
-      "categories": [
-        "ml",
-        "catalysis"
-      ],
-      "category": "ml",
-      "relevance": 92,
       "ccel": false
     },
     {
@@ -16740,7 +16758,7 @@
       "abstract": "Object placement in robotic tasks is inherently challenging due to the diversity of object geometries and placement configurations. To address this, we propose AnyPlace, a two-stage method trained entirely on synthetic data, capable of predicting a wide range of feasible placement poses for real-world tasks. Our key insight is that by leveraging a Vision-Language Model (VLM) to identify rough placement locations, we focus only on the relevant regions for local placement, which enables us to train the low-level placement-pose-prediction model to capture diverse placements efficiently. For training, we generate a fully synthetic dataset of randomly generated objects in different placement configurations (insertion, stacking, hanging) and train local placement-prediction models. We conduct extensive evaluations in simulation, demonstrating that our method outperforms baselines in terms of success rate, coverage of possible placement modes, and precision. In real-world experiments, we show how our approach directly transfers models trained purely on synthetic data to the real world, where it successfully performs placements in scenarios where other models struggle -- such as with varying object geometries, diverse placement modes, and achieving high precision for fine placement. More at: https://any-place.github.io.",
       "date": "2025-10-07",
       "citations": 25,
-      "pdf_url": "https://arxiv.org/pdf/2502.04531",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v305/main/assets/zhao25b/zhao25b.pdf",
       "url": "https://proceedings.mlr.press/v305/zhao25b.html",
       "open_access": true,
       "group": "aspuruguzik",
@@ -16829,7 +16847,7 @@
       "authors_str": "Marta Skreta; Tara Akhound-Sadegh; Viktor Ohanesian; Roberto Bondesan; Alán Aspuru‐Guzik et al.",
       "abstract": "While score-based generative models are the model of choice across diverse domains, there are limited tools available for controlling inference-time behavior in a principled manner, e.g. for composing multiple pretrained models. Existing classifier-free guidance methods use a simple heuristic to mix conditional and unconditional scores to approximately sample from conditional distributions. However, such methods do not approximate the intermediate distributions, necessitating additional `corrector' steps. In this work, we provide an efficient and principled method for sampling from a sequence of annealed, geometric-averaged, or product distributions derived from pretrained score-based models. We derive a weighted simulation scheme which we call Feynman-Kac Correctors (FKCs) based on the celebrated Feynman-Kac formula by carefully accounting for terms in the appropriate partial differential equations (PDEs). To simulate these PDEs, we propose Sequential Monte Carlo (SMC) resampling algorithms that leverage inference-time scaling to improve sampling quality. We empirically demonstrate the utility of our methods by proposing amortized sampling via inference-time temperature annealing, improving multi-objective molecule generation using pretrained models, and improving classifier-free guidance for text-to-image generation. Our code is available at https://github.com/martaskrt/fkc-diffusion.",
       "date": "2025-10-06",
-      "citations": 142,
+      "citations": 144,
       "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/skreta25a/skreta25a.pdf",
       "url": "https://proceedings.mlr.press/v267/skreta25a.html",
       "open_access": true,
@@ -17743,7 +17761,7 @@
       "abstract": "Lithium thiophosphate (LPS) is a promising solid electrolyte for next-generation lithium-ion batteries due to its superior energy storage, high ionic conductivity, and low-flammability properties. Despite its potential, the high reactivity of LPS with common contaminants such as atmospheric water, preparation solvents, and electrode materials poses significant challenges for commercialization. The lack of understanding regarding the structure, morphology, and chemical behavior of the surface of LPS slows down the search for solutions to these issues. Here, we utilize a machine-learning interatomic potential to achieve a fundamental atomistic understanding of the mechanical and chemical properties of the β - Li 3 PS 4 surfaces. Employing molecular-dynamics simulations, we identify relevant complexions formed by surface reconstructions, determine their surface energies, and compute the Wulff shape of β -LPS. The most stable complexions exhibit properties distinctly different from the bulk, including amorphization, increased density, decreased conductivity, and large deformation of the structural building blocks. We demonstrate that these surfaces are not static but undergo significant dynamical activity at room temperature, which is clearly identified by an analysis featuring a time-averaged structural descriptor. Finally, we examine the changes of the electronic structure induced by the surface complexions as well as their effect on the reaction enthalpy with water, which provides us with details on changes in surface reactivity and active sites, underlining the importance of investigating surface complexions under realistic conditions.",
       "date": "2025-08-26",
       "citations": 7,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/5hf9-hlj6",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/5hf9-hlj6",
       "url": "https://doi.org/10.1103/5hf9-hlj6",
       "open_access": true,
       "group": "ceriotti",
@@ -18036,7 +18054,7 @@
       "authors_str": "Matthias Kellner; Jacob Brian Holmes; Ruben Rodriguez-Madrid; Florian Viscosi; Yuxuan Zhang et al.",
       "abstract": "Nuclear Magnetic Resonance (NMR) chemical shifts are powerful probes of local atomic and electronic structure that can be used to resolve the structures of powdered or amorphous molecular solids. Chemical shift driven structure elucidation depends critically on accurate and fast predictions of chemical shieldings, and machine learning (ML) models for shielding predictions are being increasingly used as scalable and efficient surrogates for demanding ab initio calculations. However, the prediction accuracies of current ML models still lag behind those of the DFT reference methods they approximate. Here, we introduce ShiftML3, a deep-learning model that improves the accuracy of predictions of isotropic chemical shieldings in molecular solids, and does so while also predicting the full shielding tensor. On experimental benchmark sets, we find root-mean-squared errors with respect to experiment for ShiftML3 that approach those of DFT reference calculations, with RMSEs of 0.53 ppm for 1H, 2.4 ppm for 13C, and 7.2 ppm for 15N, compared to DFT values of 0.49, 2.3, and 5.8 ppm, respectively.",
       "date": "2025-08-18",
-      "citations": 24,
+      "citations": 25,
       "pdf_url": "https://arxiv.org/pdf/2506.13146",
       "url": "https://doi.org/10.1021/acs.jpclett.5c01819",
       "open_access": true,
@@ -19745,7 +19763,7 @@
       "authors_str": "Janosh Riebesell; Rhys E. A. Goodall; Philipp Benner; Yuan Chiang; Bowen Deng et al.",
       "abstract": "The rapid adoption of machine learning in various scientific domains calls for the development of best practices and community agreed-upon benchmarking tasks and metrics. We present Matbench Discovery as an example evaluation framework for machine learning energy models, here applied as pre-filters to first-principles computed data in a high-throughput search for stable inorganic crystals. We address the disconnect between (1) thermodynamic stability and formation energy and (2) retrospective and prospective benchmarking for materials discovery. Alongside this paper, we publish a Python package to aid with future model submissions and a growing online leaderboard with adaptive user-defined weighting of various performance metrics allowing researchers to prioritize the metrics they value most. To answer the question of which machine learning methodology performs best at materials discovery, our initial release includes random forests, graph neural networks, one-shot predictors, iterative Bayesian optimizers and universal interatomic potentials. We highlight a misalignment between commonly used regression metrics and more task-relevant classification metrics for materials discovery. Accurate regressors are susceptible to unexpectedly high false-positive rates if those accurate predictions lie close to the decision boundary at 0 eV per atom above the convex hull. The benchmark results demonstrate that universal interatomic potentials have advanced sufficiently to effectively and cheaply pre-screen thermodynamic stable hypothetical materials in future expansions of high-throughput materials databases.",
       "date": "2025-06-23",
-      "citations": 515,
+      "citations": 517,
       "pdf_url": "https://www.nature.com/articles/s42256-025-01055-1.pdf",
       "url": "https://doi.org/10.1038/s42256-025-01055-1",
       "open_access": true,
@@ -21531,7 +21549,7 @@
       "authors_str": "Amaruka Hazari; Michael R. Sawaya; Hyeonju Lee; Maria Sajimon; Hyungjun Kim et al.",
       "abstract": "The rippled β-sheet is a structural motif formed by certain racemic peptides that is distinct from the commonly known pleated β-sheet. Although the structure was predicted in 1953, unambiguous crystallographic observation of a rippled β-sheet was not reported until 2022. The structural foundation of the rippled β-sheet field continues to expand, stimulating new research questions, both fundamental and applied. Recent studies found that racemic peptides of varied length and amino acid composition assemble into rippled β-sheets. Intriguingly, certain rippled sheets were found to encapsulate small molecules in ways that could become useful in drug delivery, or to trap harmful substances. These and many other potential applications hinge on the development of a comprehensive structural foundation based on both experiment and theory. In this paper we introduce the concept of the single-component rippled-sheet, composed of joined segments of L and D chirality. The scope of rippled sheet-forming motifs is expanded to include two unexplored classes of rippled sheets: single-component cyclic and linear peptide chimeras. We report on the design, synthesis, and crystal structural characterization of eight self-assembling peptide systems. All five linear systems, in which amino acid sequence, charge and chirality were varied, formed rippled β-sheets with distinct two- and three-dimensional lattices. Of the three cyclic peptides, however, only one system formed a rippled β-sheet, while the other two formed pleated β-sheets. Molecular modeling is used to better understand chiral selection in cyclic systems.",
       "date": "2025-04-02",
-      "citations": 9,
+      "citations": 10,
       "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2025/sc/d4sc08079c",
       "url": "https://doi.org/10.1039/d4sc08079c",
       "open_access": true,
@@ -21794,7 +21812,7 @@
       "authors_str": "Haeun Kang; Subin Yu; Ryeong Myeong Kim; Youngbi Kim; Sang Chul Shin et al.",
       "abstract": "Cascade enzymatic reactions in living organisms are fundamental reaction mechanisms in coordinating various complex biochemical processes such as metabolism, signal transduction, and gene regulation. Many studies have attempted to mimic cascade reactions using nanoparticles with enzyme-like activity; however, precisely tuning each reaction within complex networks to enhance the catalytic activity remains challenging. Here, we present enzyme-like chiral plasmonic nanoparticles for optically tunable catalytic cancer therapy. We create chiral plasmonic nanoparticles with glucose oxidase (GOD) and peroxidase (POD) activities, followed by introducing circularly polarized light (CPL). By sequentially activating GOD and POD reactions with right-handed CPL (RC) followed by left-handed CPL (LC), we achieve 1.25- and 1.9-fold enhanced catalytic performance (overall 1.3 times enhancement) compared to non-controlled cascade reactions by creating an optimal acidic environment for the subsequent reaction. Moreover, the D-Au nanoparticle shows a 2-fold higher binding selectivity to D-glucose substrates, attributed to chirality matching. In both cell studies and male mouse models, sequentially irradiated groups (RC followed by LC) exhibit the highest radical generation and the most efficient treatment outcomes compared to the other systems under different irradiation conditions. We believe that our system holds strong potential for medical applications, suggesting a promising platform for catalytic therapy.",
       "date": "2025-03-15",
-      "citations": 51,
+      "citations": 52,
       "pdf_url": "https://doi.org/10.1038/s41467-025-57716-7",
       "url": "https://doi.org/10.1038/s41467-025-57716-7",
       "open_access": true,
@@ -22052,7 +22070,7 @@
       "authors_str": "Aaron D. Kaplan; Runze Liu; Qi, Ji; Tsz Wai Ko; Bowen Deng et al.",
       "abstract": "Accurate potential energy surface (PES) descriptions are essential for atomistic simulations of materials. Universal machine learning interatomic potentials (UMLIPs)$^{1-3}$ offer a computationally efficient alternative to density functional theory (DFT)$^4$ for PES modeling across the periodic table. However, their accuracy today is fundamentally constrained due to a reliance on DFT relaxation data.$^{5,6}$ Here, we introduce MatPES, a foundational PES dataset comprising $\\sim 400,000$ structures carefully sampled from 281 million molecular dynamics snapshots that span 16 billion atomic environments. We demonstrate that UMLIPs trained on the modestly sized MatPES dataset can rival, or even outperform, prior models trained on much larger datasets across a broad range of equilibrium, near-equilibrium, and molecular dynamics property benchmarks. We also introduce the first high-fidelity PES dataset based on the revised regularized strongly constrained and appropriately normed (r$^2$SCAN) functional$^7$ with greatly improved descriptions of interatomic bonding. The open source MatPES initiative emphasizes the importance of data quality over quantity in materials science and enables broad community-driven advancements toward more reliable, generalizable, and efficient UMLIPs for large-scale materials discovery and design.",
       "date": "2025-03-06",
-      "citations": 218,
+      "citations": 219,
       "pdf_url": "https://arxiv.org/pdf/2503.04070",
       "url": "http://arxiv.org/abs/2503.04070",
       "open_access": true,
@@ -22215,7 +22233,7 @@
       "authors_str": "Simon Divilov; Hagen Eckert; Scott D. Thiel; Sean D. Griesemer; Rico Friedrich et al.",
       "abstract": "",
       "date": "2025-03-01",
-      "citations": 22,
+      "citations": 23,
       "pdf_url": "https://arxiv.org/pdf/2507.03422",
       "url": "https://doi.org/10.1007/s44210-025-00058-2",
       "open_access": true,
@@ -23636,7 +23654,7 @@
       "authors_str": "Amir Omranpour; Jan Elsner; K. Nikolas Lausch; Jörg Behler",
       "abstract": "The production of many bulk chemicals relies on heterogeneous catalysis. The rational design or improvement of the required catalysts critically depends on insights into the underlying mechanisms on the atomic scale. In recent years, substantial progress has been made in applying advanced experimental techniques to complex catalytic reactions in operando, but in order to achieve a comprehensive understanding, additional information from computer simulations is indispensable in many cases. In particular, ab initio molecular dynamics (AIMD) has become an important tool to explicitly address the atomistic level structure, dynamics, and reactivity of interfacial systems, but the high computational costs limit applications to systems consisting of at most a few hundred atoms for simulation times of up to tens of picoseconds. Rapid advances in the development of modern machine learning potentials (MLP) now offer a promising approach to bridge this gap, enabling simulations of complex catalytic reactions with ab initio accuracy at a small fraction of the computational costs. In this Perspective, we provide an overview of the current state of the art of applying MLPs to systems relevant for heterogeneous catalysis along with a discussion of the prospects for the use of MLPs in catalysis science in the years to come.",
       "date": "2025-01-15",
-      "citations": 149,
+      "citations": 150,
       "pdf_url": "https://arxiv.org/pdf/2411.00720",
       "url": "https://doi.org/10.1021/acscatal.4c06717",
       "open_access": true,
@@ -24498,7 +24516,7 @@
       "authors_str": "Riley J. Hickman; Malcolm Sim; Sergio Pablo‐García; Gary Tom; Ivan Woolhouse et al.",
       "abstract": "Self-driving laboratories (SDLs) are next-generation research and development platforms for closed-loop, autonomous experimentation that combine ideas from artificial intelligence, robotics, and high-performance computing.",
       "date": "2025-01-01",
-      "citations": 79,
+      "citations": 80,
       "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2025/dd/d4dd00115j",
       "url": "https://doi.org/10.1039/d4dd00115j",
       "open_access": true,
@@ -24628,7 +24646,7 @@
       "authors_str": "Brandon M. Wood; Misko Dzamba; Xiang Fu; Meng Gao; Muhammed Shuaibi et al.",
       "abstract": "The ability to quickly and accurately compute properties from atomic simulations is critical for advancing a large number of applications in chemistry and materials science including drug discovery, energy storage, and semiconductor manufacturing. To address this need, Meta FAIR presents a family of Universal Models for Atoms (UMA), designed to push the frontier of speed, accuracy, and generalization. UMA models are trained on half a billion unique 3D atomic structures (the largest training runs to date) by compiling data across multiple chemical domains, e.g. molecules, materials, and catalysts. We develop empirical scaling laws to help understand how to increase model capacity alongside dataset size to achieve the best accuracy. The UMA small and medium models utilize a novel architectural design we refer to as mixture of linear experts that enables increasing model capacity without sacrificing speed. For example, UMA-medium has 1.4B parameters but only ~50M active parameters per atomic structure. We evaluate UMA models on a diverse set of applications across multiple domains and find that, remarkably, a single model without any fine-tuning can perform similarly or better than specialized models. We are releasing the UMA code, weights, and associated data to accelerate computational workflows and enable the community to continue to build increasingly capable AI models.",
       "date": "2025-01-01",
-      "citations": 593,
+      "citations": 594,
       "pdf_url": "https://doi.org/10.52202/085713-4310",
       "url": "https://doi.org/10.52202/085713-4310",
       "open_access": true,
@@ -25380,7 +25398,7 @@
         "Samuel M. Blau"
       ],
       "authors_str": "Laura Zichi; Daniel Barter; Eric Sivonxay; Evan Walter Clark Spotte‐Smith; Rohith Srinivaas Mohanakrishnan et al.",
-      "abstract": "Macroscopic chemical and physical phenomena are driven by microscopic interactions at the atomic and molecular scales.In order to capture complex processes with high fidelity, simulation methods that bridge disparate time and length scales are needed.While techniques like molecular dynamics and ab initio simulations capture dynamics and reactivity at high resolution, they cannot be used beyond relatively small length (hundreds to thousands of atoms) and time scales (picoseconds to microseconds).Kinetic Monte Carlo (kMC) approaches overcome these limitations to bridge length and time scales across several orders of magnitude while retaining relevant microscopic resolution, making it a powerful and flexible tool.",
+      "abstract": "Macroscopic chemical and physical phenomena are driven by microscopic interactions at the atomic and molecular scales. In order to capture complex processes with high fidelity, simulation methods that bridge disparate time and length scales are needed. While techniques like molecular dynamics and ab initio simulations capture dynamics and reactivity at high resolution, they cannot be used beyond relatively small length (hundreds to thousands of atoms) and time scales (picoseconds to microseconds). Kinetic Monte Carlo (kMC) approaches overcome these limitations to bridge length and time scales across several orders of magnitude while retaining relevant microscopic resolution, making it a powerful and flexible tool.",
       "date": "2024-12-17",
       "citations": 10,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.07244.pdf",
@@ -26240,7 +26258,7 @@
       "authors_str": "Roger de Paz-Castany; Konrad Eiler; Aliona Nicolenco; Maria Lekka; Eva García‐Lecina et al.",
       "abstract": "Ni-W alloy films were electrodeposited from a gluconate aqueous bath at pH=5.0, at varying current densities and temperatures. While there is little to no difference in composition, i. e., all films possess ~12 at.% W, their activity at hydrogen evolution reaction (HER) in acidic medium is greatly influenced by differences in surface morphology. The kinetics of HER in 0.5 M H2SO4 indicates that the best performing film was obtained at a current density of -4.8 mA/cm2 and 50 °C. The Tafel slopes (b) and the overpotentials at a geometric current density of -10 mA/cm2 (η10) obtained for 200 cycles of linear sweep voltammetry (LSV) from a set of films deposited using different parameters were fed into a machine learning algorithm to predict optimum deposition conditions to minimize b, η10, and the degradation of samples over time. The optimum deposition conditions predicted by the machine learning model led to the electrodeposition of Ni-W films with superior performance, exhibiting b of 33-45 mV/dec and an η10 of 0.09-0.10 V after 200 LSVs.",
       "date": "2024-11-13",
-      "citations": 16,
+      "citations": 17,
       "pdf_url": "https://doi.org/10.1002/cssc.202400444",
       "url": "https://doi.org/10.1002/cssc.202400444",
       "open_access": true,
@@ -27060,7 +27078,7 @@
       "authors_str": "Blake Duschatko; Xiang Fu; Cameron J. Owen; Yu Xie; Albert Musaelian et al.",
       "abstract": "We present a differentiable formalism for learning free energies that is capable of capturing arbitrarily complex model dependencies on coarse-grained coordinates and finite-temperature response to variation of general system parameters. This is done by endowing models with explicit dependence on temperature and parameters and by exploiting exact differential thermodynamic relationships between the free energy, ensemble averages, and response properties. Formally, we derive an approach for learning high-dimensional cumulant generating functions using statistical estimates of their derivatives, which are observable cumulants of the underlying random variable. The proposed formalism opens ways to resolve several outstanding challenges in bottom-up molecular coarse graining dealing with multiple minima and state dependence. This is realized by using additional differential relationships in the loss function to significantly improve the learning of free energies, while exactly preserving the Boltzmann distribution governing the corresponding fine-grain all-atom system. As an example, we go beyond the standard force-matching procedure to demonstrate how leveraging the thermodynamic relationship between free energy and values of ensemble averaged all-atom potential energy improves the learning efficiency and accuracy of the free energy model. The result is significantly better sampling statistics of structural distribution functions. The theoretical framework presented here is demonstrated via implementations in both kernel-based and neural network machine learning regression methods and opens new ways to train accurate machine learning models for studying thermodynamic and response properties of complex molecular systems.",
       "date": "2024-09-30",
-      "citations": 13,
+      "citations": 14,
       "pdf_url": "https://www.researchsquare.com/article/rs-4927414/latest.pdf",
       "url": "https://doi.org/10.21203/rs.3.rs-4927414/v1",
       "open_access": true,
@@ -27733,7 +27751,7 @@
       "authors_str": "Nicholas H. Angello; David Friday; Changhyun Hwang; Seungjoo Yi; Austin Cheng et al.",
       "abstract": "",
       "date": "2024-08-28",
-      "citations": 116,
+      "citations": 117,
       "pdf_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/64ef56463fdae147fa2346d4/original/closed-loop-transfer-enables-ai-to-yield-chemical-knowledge.pdf",
       "url": "https://doi.org/10.1038/s41586-024-07892-1",
       "open_access": true,
@@ -28065,7 +28083,7 @@
       "authors_str": "Gary Tom; Stefan P. Schmid; Sterling G. Baird; Yang Cao; Kourosh Darvish et al.",
       "abstract": "Self-driving laboratories (SDLs) promise an accelerated application of the scientific method. Through the automation of experimental workflows, along with autonomous experimental planning, SDLs hold the potential to greatly accelerate research in chemistry and materials discovery. This review provides an in-depth analysis of the state-of-the-art in SDL technology, its applications across various scientific disciplines, and the potential implications for research and industry. This review additionally provides an overview of the enabling technologies for SDLs, including their hardware, software, and integration with laboratory infrastructure. Most importantly, this review explores the diverse range of scientific domains where SDLs have made significant contributions, from drug discovery and materials science to genomics and chemistry. We provide a comprehensive review of existing real-world examples of SDLs, their different levels of automation, and the challenges and limitations associated with each domain.",
       "date": "2024-08-13",
-      "citations": 1132,
+      "citations": 1133,
       "pdf_url": "https://doi.org/10.1021/acs.chemrev.4c00055",
       "url": "https://doi.org/10.1021/acs.chemrev.4c00055",
       "open_access": true,
@@ -28233,7 +28251,7 @@
       "authors_str": "Haochen Yu; Matteo Giantomassi; Giuliana Materzanini; Junjie Wang; Gian‐Marco Rignanese",
       "abstract": "Machine‐learning interatomic potentials have revolutionized materials modeling at the atomic scale. Thanks to these, it is now indeed possible to perform simulations of ab initio quality over very large time and length scales. More recently, various universal machine‐learning models have been proposed as an out‐of‐box approach avoiding the need to train and validate specific potentials for each particular material of interest. In this paper, we review and evaluate four different universal machine‐learning interatomic potentials (uMLIPs), all based on graph neural network architectures which have demonstrated transferability from one chemical system to another. The evaluation procedure relies on data both from a recent verification study of density‐functional‐theory implementations and from the Materials Project. Through this comprehensive evaluation, we aim to provide guidance to materials scientists in selecting suitable models for their specific research problems, offer recommendations for model selection and optimization, and stimulate discussion on potential areas for improvement in current machine‐learning methodologies in materials science.",
       "date": "2024-07-31",
-      "citations": 99,
+      "citations": 100,
       "pdf_url": "https://doi.org/10.1002/mgea.58",
       "url": "https://doi.org/10.1002/mgea.58",
       "open_access": true,
@@ -28994,7 +29012,7 @@
       "authors_str": "Kristina Edfeldt; A.M. Edwards; Ola Engkvist; Judith Günther; Matthew Hartley et al.",
       "abstract": "The Structural Genomics Consortium is an international open science research organization with a focus on accelerating early-stage drug discovery, namely hit discovery and optimization. We, as many others, believe that artificial intelligence (AI) is poised to be a main accelerator in the field. The question is then how to best benefit from recent advances in AI and how to generate, format and disseminate data to enable future breakthroughs in AI-guided drug discovery. We present here the recommendations of a working group composed of experts from both the public and private sectors. Robust data management requires precise ontologies and standardized vocabulary while a centralized database architecture across laboratories facilitates data integration into high-value datasets. Lab automation and opening electronic lab notebooks to data mining push the boundaries of data sharing and data modeling. Important considerations for building robust machine-learning models include transparent and reproducible data processing, choosing the most relevant data representation, defining the right training and test sets, and estimating prediction uncertainty. Beyond data-sharing, cloud-based computing can be harnessed to build and disseminate machine-learning models. Important vectors of acceleration for hit and chemical probe discovery will be (1) the real-time integration of experimental data generation and modeling workflows within design-make-test-analyze (DMTA) cycles openly, and at scale and (2) the adoption of a mindset where data scientists and experimentalists work as a unified team, and where data science is incorporated into the experimental design.",
       "date": "2024-07-05",
-      "citations": 45,
+      "citations": 46,
       "pdf_url": "https://www.nature.com/articles/s41467-024-49777-x.pdf",
       "url": "https://doi.org/10.1038/s41467-024-49777-x",
       "open_access": true,
@@ -29833,7 +29851,7 @@
         "Yong‐Young Noh"
       ],
       "authors_str": "Huihui Zhu; Ao Liu; Kyu In Shim; Jisu Hong; Jeong Woo Han et al.",
-      "abstract": "The method used to calculate the mobility in the originally published article likely led to an overestimation of its value.Using the more appropriately modified equation:in which the threshold voltage, V Th , is considered) a better estimate of the champion mobility is 2.5 cm 2 V -1 s -1 .This is lower than the original 3.5 cm 2 V -1 s -1 extracted by plotting μ versus V GS following the 2403672 (2 of 4) 15214095,",
+      "abstract": "The method used to calculate the mobility in the originally published article likely led to an overestimation of its value. Using the more appropriately modified equation:in which the threshold voltage, V Th , is considered) a better estimate of the champion mobility is 2.5 cm 2 V -1 s -1 .This is lower than the original 3.5 cm 2 V -1 s -1 extracted by plotting μ versus V GS following the 2403672 (2 of 4) 15214095,",
       "date": "2024-05-27",
       "citations": 0,
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202403672",
@@ -29892,7 +29910,7 @@
         "Kristin Aslaug Persson"
       ],
       "authors_str": "Max C. Gallant; Kristin Aslaug Persson",
-      "abstract": "pylattica provides a simple and flexible framework for prototyping lattice-based simulations such as atomistic Monte Carlo simulations or cellular automata.It is differentiated from other lattice simulation packages by i) its agnosticism toward the form of the update rule, simulation structure, neighborhood structure, and simulation state and ii) its interoperability with the pymatgen package which allows modeling of arbitrary crystalline systems (i.e.not only two or three dimensional square grids), and makes it particularly well suited to applications in materials science and chemistry.",
+      "abstract": "pylattica provides a simple and flexible framework for prototyping lattice-based simulations such as atomistic Monte Carlo simulations or cellular automata. It is differentiated from other lattice simulation packages by i) its agnosticism toward the form of the update rule, simulation structure, neighborhood structure, and simulation state and ii) its interoperability with the pymatgen package which allows modeling of arbitrary crystalline systems (i.e.not only two or three dimensional square grids), and makes it particularly well suited to applications in materials science and chemistry.",
       "date": "2024-05-25",
       "citations": 1,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.06170.pdf",
@@ -30147,7 +30165,7 @@
       "authors_str": "Yoonjun Cho; Kwang Hee Kim; Prasanta Dhak; Zhen Wang; Hayoung Jeong et al.",
       "abstract": "Cu is a key element for many photo- and electro-driven catalyst systems, but it readily undergoes natural oxidation in air and electron-mediated support interactions when in contact with reducible oxides. The production of value-added hydrocarbons via photocatalytic CO 2 reduction is promising, but it remains an unresolved challenge due to the hurdles associated with controlling the valence state of the Cu cocatalyst within a heterogeneous composite formed as a result of oxidative stabilization during nucleation process. Herein, we report a local-charge-mediated strategy to synthesize Cu nanoparticles on a TiO 2 photocatalyst, thus inducing a stable intermediate Cu valence state favorable for spontaneous C–C dimerization. Distinctive to fast-driven Cu 2+ -dominant valence state generation upon photoreduction, the negatively charged local electrons within the oxygen-deficient TiO 2– x environment facilitates anoxic stabilization toward the Cu + -dominant valence state under dark conditions. Supported by combined structural analysis and theoretical calculations, the optimized Cu/TiO 2– x exhibited a significant photocatalytic ethylene production rate of 1.85 μmol/g·h, making this a potential strategy to utilize interfacial coordination chemistry.",
       "date": "2024-05-15",
-      "citations": 55,
+      "citations": 56,
       "pdf_url": null,
       "url": "https://doi.org/10.1021/acsenergylett.4c00762",
       "open_access": false,
@@ -30307,7 +30325,7 @@
       "abstract": "Hamiltonian simulation is known to be one of the fundamental building blocks of a variety of quantum algorithms such as its most immediate application, that of simulating many-body systems to extract their physical properties. In this work, we present qSWIFT, a high-order randomized algorithm for Hamiltonian simulation. In qSWIFT, the required number of gates for a given precision is independent of the number of terms in the Hamiltonian, while the systematic error is exponentially reduced with regard to the order parameter. In this respect, our qSWIFT is a higher-order counterpart of the previously proposed quantum stochastic drift protocol (qDRIFT), the number of gates in which scales linearly with the inverse of the precision required. We construct the qSWIFT channel and establish a rigorous bound for the systematic error quantified by the diamond norm. qSWIFT provides an algorithm to estimate given physical quantities by using a system with one ancilla qubit, which is as simple as other product-formula-based approaches such as regular Trotter-Suzuki decompositions and qDRIFT. Our numerical experiment reveals that the required number of gates in qSWIFT is significantly reduced compared to qDRIFT. In particular, the advantage is significant for problems where high precision is required; e.g., to achieve a systematic relative propagation error of 10−6 , the required number of gates in third-order qSWIFT is 1000 times smaller than that of qDRIFT. Published by the American Physical Society 2024",
       "date": "2024-05-08",
       "citations": 62,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PRXQuantum.5.020330",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXQuantum.5.020330",
       "url": "https://doi.org/10.1103/prxquantum.5.020330",
       "open_access": true,
       "group": "aspuruguzik",
@@ -30670,7 +30688,7 @@
       "authors_str": "Mohsen Tamtaji; Min Gyu Kim; Jun Wang; Patrick Ryan Galligan; Haoyu Zhu et al.",
       "abstract": "The design of high-entropy single-atom catalysts (HESAC) with 5.2 times higher entropy compared to single-atom catalysts (SAC) is proposed, by using four different metals (FeCoNiRu-HESAC) for oxygen reduction reaction (ORR). Fe active sites with intermetallic distances of 6.1 Å exhibit a low ORR overpotential of 0.44 V, which originates from weakening the adsorption of OH intermediates. Based on density functional theory (DFT) findings, the FeCoNiRu-HESAC with a nitrogen-doped sample were synthesized. The atomic structures are confirmed with X-ray photoelectron spectroscopy (XPS), X-ray absorption (XAS), and scanning transmission electron microscopy (STEM). The predicted high catalytic activity is experimentally verified, finding that FeCoNiRu-HESAC has overpotentials of 0.41 and 0.37 V with Tafel slopes of 101 and 210 mVdec-1 at the current density of 1 mA cm-2 and the kinetic current densities of 8.2 and 5.3 mA cm-2, respectively, in acidic and alkaline electrolytes. These results are comparable with Pt/C. The FeCoNiRu-HESAC is used for Zinc-air battery applications with an open circuit potential of 1.39 V and power density of 0.16 W cm-2. Therefore, a strategy guided by DFT is provided for the rational design of HESAC which can be replaced with high-cost Pt catalysts toward ORR and beyond.",
       "date": "2024-04-30",
-      "citations": 85,
+      "citations": 86,
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202309883",
       "url": "https://doi.org/10.1002/advs.202309883",
       "open_access": true,
@@ -31448,7 +31466,7 @@
       "authors_str": "Jyotshna Pokharel; Arthur von Wald Cresce; Bharat Pant; Moon Young Yang; Ashim Gurung et al.",
       "abstract": "Constructing an artificial solid electrolyte interphase (SEI) on lithium metal electrodes is a promising approach to address the rampant growth of dangerous lithium morphologies (dendritic and dead Li0) and low Coulombic efficiency that plague development of lithium metal batteries, but how Li+ transport behavior in the SEI is coupled with mechanical properties remains unknown. We demonstrate here a facile and scalable solution-processed approach to form a Li3N-rich SEI with a phase-pure crystalline structure that minimizes the diffusion energy barrier of Li+ across the SEI. Compared with a polycrystalline Li3N SEI obtained from conventional practice, the phase-pure/single crystalline Li3N-rich SEI constitutes an interphase of high mechanical strength and low Li+ diffusion barrier. We elucidate the correlation among Li+ transference number, diffusion behavior, concentration gradient, and the stability of the lithium metal electrode by integrating phase field simulations with experiments. We demonstrate improved reversibility and charge/discharge cycling behaviors for both symmetric cells and full lithium-metal batteries constructed with this Li3N-rich SEI. These studies may cast new insight into the design and engineering of an ideal artificial SEI for stable and high-performance lithium metal batteries.",
       "date": "2024-04-10",
-      "citations": 310,
+      "citations": 311,
       "pdf_url": "https://www.nature.com/articles/s41467-024-47521-z.pdf",
       "url": "https://doi.org/10.1038/s41467-024-47521-z",
       "open_access": true,
@@ -32482,7 +32500,7 @@
       "authors_str": "Tom Barnowsky; Stefano Curtarolo; Arkady V. Krasheninnikov; Thomas Heine; Rico Friedrich",
       "abstract": "Controlling the magnetic state of two-dimensional (2D) materials is crucial for spintronics. By employing data-mining and autonomous density functional theory calculations, we demonstrate the switching of magnetic properties of 2D non-van der Waals materials upon hydrogen passivation. The magnetic configurations are tuned to states with flipped and enhanced moments. For 2D CdTiO3─a diamagnetic compound in the pristine case─we observe an onset of ferromagnetism upon hydrogenation. Further investigation of the magnetization density of the pristine and passivated systems provides a detailed analysis of modified local spin symmetries and the emergence of ferromagnetism. Our results indicate that selective surface passivation is a powerful tool for tailoring magnetic properties of nanomaterials, such as non-vdW 2D compounds.",
       "date": "2024-03-06",
-      "citations": 19,
+      "citations": 20,
       "pdf_url": "https://doi.org/10.1021/acs.nanolett.3c04777",
       "url": "https://doi.org/10.1021/acs.nanolett.3c04777",
       "open_access": true,
@@ -33166,7 +33184,7 @@
       "authors_str": "John M. Dagdelen; Alexander Dunn; Sang‐Hoon Lee; Nicholas Walker; Andrew Rosen et al.",
       "abstract": "Extracting structured knowledge from scientific text remains a challenging task for machine learning models. Here, we present a simple approach to joint named entity recognition and relation extraction and demonstrate how pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge. We test three representative tasks in materials chemistry: linking dopants and host materials, cataloging metal-organic frameworks, and general composition/phase/morphology/application information extraction. Records are extracted from single sentences or entire paragraphs, and the output can be returned as simple English sentences or a more structured format such as a list of JSON objects. This approach represents a simple, accessible, and highly flexible route to obtaining large databases of structured specialized scientific knowledge extracted from research papers.",
       "date": "2024-02-15",
-      "citations": 1447,
+      "citations": 1448,
       "pdf_url": "https://www.nature.com/articles/s41467-024-45563-x.pdf",
       "url": "https://doi.org/10.1038/s41467-024-45563-x",
       "open_access": true,
@@ -33817,7 +33835,7 @@
       "authors_str": "Guy C. Moore; Matthew K. Horton; Edward Linscott; Alex M. Ganose; Martin Siron et al.",
       "abstract": "$\\mathrm{DFT}+U$ provides a convenient, cost-effective correction for the self-interaction error (SIE) that arises when describing correlated electronic states using conventional approximate density functional theory (DFT). The success of a $\\mathrm{DFT}+U$(+$J$) calculation hinges on the accurate determination of its Hubbard $U$ and Hund $J$ parameters, and the linear response (LR) methodology has proven to be computationally effective and accurate for calculating these parameters. This study provides a high-throughput computational analysis of the $U$ and $J$ values for transition metal $d$-electron states in a representative set of over 1000 magnetic transition metal oxides (TMOs), providing a frame of reference for researchers who use $\\mathrm{DFT}+U$ to study transition metal oxides. In order to perform this high-throughput study, an atomate workflow is developed for calculating $U$ and $J$ values automatically on massively parallel supercomputing architectures. To demonstrate an application of this workflow, the spin-canting magnetic structure and unit cell parameters of the multiferroic olivine ${\\mathrm{LiNiPO}}_{4}$ are calculated using the computed Hubbard $U$ and Hund $J$ values for $\\mathrm{Ni}\\text{\\ensuremath{-}}d$ and $\\mathrm{O}\\text{\\ensuremath{-}}p$ states, and are compared with experiment. Both the $\\mathrm{Ni}\\text{\\ensuremath{-}}d\\phantom{\\rule{0.16em}{0ex}}U$ and $J$ corrections have a strong effect on the Ni-moment canting angle. Additionally, including a $\\mathrm{O}\\text{\\ensuremath{-}}p\\phantom{\\rule{0.16em}{0ex}}U$ value results in a significantly improved agreement between the computed lattice parameters and experiment.",
       "date": "2024-01-29",
-      "citations": 201,
+      "citations": 202,
       "pdf_url": "https://arxiv.org/pdf/2201.04213",
       "url": "https://doi.org/10.1103/physrevmaterials.8.014409",
       "open_access": true,
@@ -33903,7 +33921,7 @@
       "authors_str": "Xiulei Ji; Linda F. Nazar",
       "abstract": "",
       "date": "2024-01-23",
-      "citations": 184,
+      "citations": 185,
       "pdf_url": null,
       "url": "https://doi.org/10.1038/s41893-023-01257-8",
       "open_access": false,
@@ -34487,7 +34505,7 @@
         "Alex M. Ganose"
       ],
       "authors_str": "Andrew Rosen; Max C. Gallant; Janine George; Janosh Riebesell; Hrushikesh P. Sahasrabuddhe et al.",
-      "abstract": "We present Jobflow, a domain-agnostic Python package for writing computational workflows tailored for high-throughput computing applications.With its simple decorator-based approach, functions and class methods can be transformed into compute jobs that can be stitched together into complex workflows.Jobflow fully supports dynamic workflows where the full acyclic graph of compute jobs is not known until runtime, such as compute jobs that launch other jobs based on the results of previous steps in the workflow.The results of all Jobflow compute jobs can be easily stored in a variety of filesystem-and cloud-based databases without the data storage process being part of the underlying workflow logic itself.Jobflow has been intentionally designed to be fully independent of the choice of workflow manager used to dispatch the calculations on remote computing resources.At the time of writing, Jobflow workflows can be executed either locally or across distributed compute environments via an adapter to the FireWorks package, and Jobflow fully supports the integration of additional workflow execution adapters in the future.",
+      "abstract": "We present Jobflow, a domain-agnostic Python package for writing computational workflows tailored for high-throughput computing applications. With its simple decorator-based approach, functions and class methods can be transformed into compute jobs that can be stitched together into complex workflows. Jobflow fully supports dynamic workflows where the full acyclic graph of compute jobs is not known until runtime, such as compute jobs that launch other jobs based on the results of previous steps in the workflow. The results of all Jobflow compute jobs can be easily stored in a variety of filesystem-and cloud-based databases without the data storage process being part of the underlying workflow logic itself. Jobflow has been intentionally designed to be fully independent of the choice of workflow manager used to dispatch the calculations on remote computing resources. At the time of writing, Jobflow workflows can be executed either locally or across distributed compute environments via an adapter to the FireWorks package, and Jobflow fully supports the integration of additional workflow execution adapters in the future.",
       "date": "2024-01-07",
       "citations": 68,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.05995.pdf",
@@ -34555,7 +34573,7 @@
       "authors_str": "Daeeun Choi; Hyeonjung Tari Jung; Jihye Im; Seung Yeop Yi; Seongbeen Kim et al.",
       "abstract": "Single-atom nanozymes (SAzymes) constitute a promising category of enzyme-mimicking materials with outstanding catalytic performance. The performance of SAzymes improves through modification of the coordination environments around the metal center. However, the catalytic turnover rates of SAzymes, which are key measures of the effectiveness of active site modifications, remain lower than those of natural enzymes, especially in peroxidase-reactions. Here, the first and second shell coordination tuning strategy that yields SAzymes with structures and activities analogous to those of natural enzymes is reported. The optimized SAzyme exhibits a turnover rate of 52.7 s-1 and a catalytic efficiency of 6.97 × 105 M-1 s-1. A computational study reveals that axial S-ligands induce an alternative reaction mechanism, and SO2- functional groups provide hydrogen bonds to reduce the activation energy. In addition, SAzyme shows superior anti-tumor ability in vitro and in vivo. These results demonstrate the validity of coordination engineering strategies and the carcinostatic potential of SAzymes.",
       "date": "2024-01-04",
-      "citations": 57,
+      "citations": 58,
       "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adma.202306602",
       "url": "https://doi.org/10.1002/adma.202306602",
       "open_access": true,
@@ -34632,7 +34650,7 @@
       "authors_str": "Simon Divilov; Hagen Eckert; David Hicks; Corey Oses; Cormac Toher et al.",
       "abstract": "The need for improved functionalities in extreme environments is fuelling interest in high-entropy ceramics1-3. Except for the computational discovery of high-entropy carbides, performed with the entropy-forming-ability descriptor4, most innovation has been slowly driven by experimental means1-3. Hence, advancement in the field needs more theoretical contributions. Here we introduce disordered enthalpy-entropy descriptor (DEED), a descriptor that captures the balance between entropy gains and enthalpy costs, allowing the correct classification of functional synthesizability of multicomponent ceramics, regardless of chemistry and structure. To make our calculations possible, we have developed a convolutional algorithm that drastically reduces computational resources. Moreover, DEED guides the experimental discovery of new single-phase high-entropy carbonitrides and borides. This work, integrated into the AFLOW computational ecosystem, provides an array of potential new candidates, ripe for experimental discoveries.",
       "date": "2024-01-03",
-      "citations": 311,
+      "citations": 312,
       "pdf_url": "https://www.nature.com/articles/s41586-023-06786-y.pdf",
       "url": "https://doi.org/10.1038/s41586-023-06786-y",
       "open_access": true,
@@ -35579,7 +35597,7 @@
       "abstract": "The honeycomb lattice of silicene exhibits a variety of nontrivial reconstructions on the Ag(111) surface, whose diversity hampers the theoretical prediction of experimentally unidentified structures using computationally expensive density functional theory (DFT) calculations. We here apply an efficient method based on an evolutionary algorithm and a Gaussian process, which is trained on the fly with DFT calculations, to the search for the stable structures of silicene on Ag(111). We demonstrate that the structure search method can not only reproduce the well-known structures, but also predict the existence of metastable structures that are close in stability to the most stable ones. Detailed analyses of the obtained results reveal that such metastable structures play crucial roles in the stabilization of less ordered phases often observed experimentally. The present method can replace the conventional manual search based on intuition and is widely applicable to the investigations of new systems such as emerging two-dimensional materials.",
       "date": "2023-12-21",
       "citations": 9,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevMaterials.7.124002",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevMaterials.7.124002",
       "url": "https://doi.org/10.1103/physrevmaterials.7.124002",
       "open_access": true,
       "group": "hammer",
@@ -35606,7 +35624,7 @@
         "Baris Key"
       ],
       "authors_str": "Bob Jin Kwon; Saul H. Lapidus; John T. Vaughey; Gerbrand Ceder; Jordi Cabana et al.",
-      "abstract": "ConspectusReversible Mg2+ intercalation in metal oxide frameworks is a key enabler for an operational Mg-ion battery with high energy density needed for the next generation of energy storage technologies. While functional Mg-ion batteries have been achieved in structures with soft anions (e.g., S2- and Se2-), they do not meet energy density requirements to compete with the current rechargeable lithium-ion batteries due to their low insertion potentials. It emphasizes the necessity of finding an oxide-based cathode that operates at high potentials. A leading hypothesis to explain the limited availability of oxide Mg-ion cathodes is the belief that Mg2+ has sluggish diffusion kinetics in oxides due to strong electrostatic interactions between the Mg2+ ions and oxide anions in the lattice. From this assessment, it can be hypothesized that such rate limiting kinetic shortcomings can be mitigated by tailoring an oxide framework through creating less stable Mg2+-O2- coordination.Based on theoretical calculations and preliminary experimental data, oxide spinels have been identified as promising cathode candidates with storage capacity, insertion potential, and cation mobility that meet the requirements for a secondary Mg-ion battery. However, spinels with a single redox metal, such as MgCr2O4 or MgMn2O4, were not found to demonstrate sufficiently reversible Mg-ion intercalation at high redox potentials when coupled with nonaqueous Mg-electrolytes. Therefore, a materials development effort was initiated to design, synthesize, and evaluate a new class of solid-solution oxide spinels that can satisfy the required properties needed to create a sustainable Mg-ion cathode. These were designed by bringing together electrochemically active metals with stable redox potentials and charged states against the electrolyte, for instance, Mn3+, in combination with a structural stabilization component, typically Cr3+. Furthermore, common spinel structural defects that degrade performance, i.e., antisite inversion, were controlled to see correlation between structures and electrochemical overpotentials, thus controlling overall hysteresis. The designed materials were characterized by both short- and long-range structure in both ex situ and in situ modes to confirm the nature of solid-solution and to correlate structural changes and redox activity to electrochemical performance. Consistent and reproducible results were observed for facile bulk Mg2+-ion activity without phase transformations, leading to enhanced energy storage capability based on reversible intercalation of Mg2+, enabled by understanding the variables that control the electrochemical performance of the spinel oxide. Based on these observations, with proper materials design, it is possible to develop an oxide cathode material that has many of the desired properties of a Li-ion intercalation cathode, representing a significant mile marker in the quest for high energy density Mg-ion batteries.This Account describes strategies for the design and development of new spinel oxide intercalation materials for high-energy Mg-ion battery cathodes through a combination of theoretical and experimental approaches. We will review the key factors that govern the kinetics of Mg2+ diffusion in spinel oxides and illustrate how material complexity correlates with the electrochemical Mg2+ activity in oxides and is supported by secondary characterization. The understanding gained from the fundamental studies of cation diffusion in oxide cathodes will be beneficial for chemists and materials scientists who are developing rechargeable batteries.",
+      "abstract": "ConspectusReversible Mg2+ intercalation in metal oxide frameworks is a key enabler for an operational Mg-ion battery with high energy density needed for the next generation of energy storage technologies. While functional Mg-ion batteries have been achieved in structures with soft anions (e.g., S2- and Se2-), they do not meet energy density requirements to compete with the current rechargeable lithium-ion batteries due to their low insertion potentials. It emphasizes the necessity of finding an oxide-based cathode that operates at high potentials. A leading hypothesis to explain the limited availability of oxide Mg-ion cathodes is the belief that Mg2+ has sluggish diffusion kinetics in oxides due to strong electrostatic interactions between the Mg2+ ions and oxide anions in the lattice. From this assessment, it can be hypothesized that such rate limiting kinetic shortcomings can be mitigated by tailoring an oxide framework through creating less stable Mg2+-O2- coordination. Based on theoretical calculations and preliminary experimental data, oxide spinels have been identified as promising cathode candidates with storage capacity, insertion potential, and cation mobility that meet the requirements for a secondary Mg-ion battery. However, spinels with a single redox metal, such as MgCr2O4 or MgMn2O4, were not found to demonstrate sufficiently reversible Mg-ion intercalation at high redox potentials when coupled with nonaqueous Mg-electrolytes. Therefore, a materials development effort was initiated to design, synthesize, and evaluate a new class of solid-solution oxide spinels that can satisfy the required properties needed to create a sustainable Mg-ion cathode. These were designed by bringing together electrochemically active metals with stable redox potentials and charged states against the electrolyte, for instance, Mn3+, in combination with a structural stabilization component, typically Cr3+. Furthermore, common spinel structural defects that degrade performance, i.e., antisite inversion, were controlled to see correlation between structures and electrochemical overpotentials, thus controlling overall hysteresis. The designed materials were characterized by both short- and long-range structure in both ex situ and in situ modes to confirm the nature of solid-solution and to correlate structural changes and redox activity to electrochemical performance. Consistent and reproducible results were observed for facile bulk Mg2+-ion activity without phase transformations, leading to enhanced energy storage capability based on reversible intercalation of Mg2+, enabled by understanding the variables that control the electrochemical performance of the spinel oxide. Based on these observations, with proper materials design, it is possible to develop an oxide cathode material that has many of the desired properties of a Li-ion intercalation cathode, representing a significant mile marker in the quest for high energy density Mg-ion batteries. This Account describes strategies for the design and development of new spinel oxide intercalation materials for high-energy Mg-ion battery cathodes through a combination of theoretical and experimental approaches. We will review the key factors that govern the kinetics of Mg2+ diffusion in spinel oxides and illustrate how material complexity correlates with the electrochemical Mg2+ activity in oxides and is supported by secondary characterization. The understanding gained from the fundamental studies of cation diffusion in oxide cathodes will be beneficial for chemists and materials scientists who are developing rechargeable batteries.",
       "date": "2023-12-19",
       "citations": 21,
       "pdf_url": "https://www.osti.gov/servlets/purl/2375859",
@@ -36096,7 +36114,7 @@
       "authors_str": "Nathan J. Szymanski; Bernardus Rendy; Yuxing Fei; Rishi E. Kumar; Tanjin He et al.",
       "abstract": "To close the gap between the rates of computational screening and experimental realization of novel materials1,2, we introduce the A-Lab, an autonomous laboratory for the solid-state synthesis of inorganic powders. This platform uses computations, historical data from the literature, machine learning (ML) and active learning to plan and interpret the outcomes of experiments performed using robotics. Over 17 days of continuous operation, the A-Lab realized 41 novel compounds from a set of 58 targets including a variety of oxides and phosphates that were identified using large-scale ab initio phase-stability data from the Materials Project and Google DeepMind. Synthesis recipes were proposed by natural-language models trained on the literature and optimized using an active-learning approach grounded in thermodynamics. Analysis of the failed syntheses provides direct and actionable suggestions to improve current techniques for materials screening and synthesis design. The high success rate demonstrates the effectiveness of artificial-intelligence-driven platforms for autonomous materials discovery and motivates further integration of computations, historical knowledge and robotics.",
       "date": "2023-11-29",
-      "citations": 1659,
+      "citations": 1661,
       "pdf_url": "https://www.nature.com/articles/s41586-023-06734-w.pdf",
       "url": "https://doi.org/10.1038/s41586-023-06734-w",
       "open_access": true,
@@ -36653,7 +36671,7 @@
       "authors_str": "Nathan J. Szymanski; Pragnay Nevatia; Christopher J. Bartel; Yan Zeng; Gerbrand Ceder",
       "abstract": "Solid-state synthesis plays an important role in the development of new materials and technologies. While in situ characterization and ab-initio computations have advanced our understanding of materials synthesis, experiments targeting new compounds often still require many different precursors and conditions to be tested. Here we introduce an algorithm (ARROWS3) designed to automate the selection of optimal precursors for solid-state materials synthesis. This algorithm actively learns from experimental outcomes to determine which precursors lead to unfavorable reactions that form highly stable intermediates, preventing the target material's formation. Based on this information, ARROWS3 proposes new experiments using precursors it predicts to avoid such intermediates, thereby retaining a larger thermodynamic driving force to form the target. We validate this approach on three experimental datasets, containing results from over 200 synthesis procedures. In comparison to black-box optimization, ARROWS3 identifies effective precursor sets for each target while requiring substantially fewer experimental iterations. These findings highlight the importance of domain knowledge in optimization algorithms for materials synthesis, which are critical for the development of fully autonomous research platforms.",
       "date": "2023-10-31",
-      "citations": 64,
+      "citations": 65,
       "pdf_url": "https://www.nature.com/articles/s41467-023-42329-9.pdf",
       "url": "https://doi.org/10.1038/s41467-023-42329-9",
       "open_access": true,
@@ -37374,7 +37392,7 @@
       "abstract": "Modern battery materials can contain many elements with substantial site disorder, and their configurational state has been shown to be critical for their performance. The intercalation voltage profile is a critical parameter to evaluate the performance of energy storage. The application of commonly used cluster expansion techniques to model the intercalation thermodynamics of such systems ab initio is challenged by the combinatorial increase in configurational degrees of freedom as the number of species grows. Such challenges necessitate the efficient generation of lattice models without overfitting and proper sampling of the configurational space under the requirement of charge balance in ionic systems. In this work, we introduce a combined approach that addresses these challenges by (1) constructing a robust cluster expansion Hamiltonian using the sparse regression technique, including ℓ 0 ℓ 2 -norm regularization and structural hierarchy; and (2) implementing semigrand-canonical Monte Carlo to sample charge-balanced ionic configurations using the table-exchange method and an ensemble average approach. These techniques are applied to a disordered rocksalt oxyfluoride Li 1.3 − x Mn 0.4 Nb 0.3 O 1.6 F 0.4 (LMNOF) that is part of a family of promising earth-abundant cathode materials. The simulated voltage profile is found to be in good agreement with experimental data and particularly provides a clear demonstration of the Mn and oxygen contributions to the redox potential as a function of Li content.",
       "date": "2023-10-09",
       "citations": 14,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PRXEnergy.2.043005",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.2.043005",
       "url": "https://doi.org/10.1103/prxenergy.2.043005",
       "open_access": true,
       "group": "ceder",
@@ -38246,7 +38264,7 @@
       "authors_str": "Bowen Deng; Peichen Zhong; KyuJung Jun; Janosh Riebesell; Kevin Han et al.",
       "abstract": "Large-scale simulations with complex electron interactions remain one of the greatest challenges for atomistic modelling. Although classical force fields often fail to describe the coupling between electronic states and ionic rearrangements, the more accurate ab initio molecular dynamics suffers from computational complexity that prevents long-time and large-scale simulations, which are essential to study technologically relevant phenomena. Here we present the Crystal Hamiltonian Graph Neural Network (CHGNet), a graph neural network-based machine-learning interatomic potential (MLIP) that models the universal potential energy surface. CHGNet is pretrained on the energies, forces, stresses and magnetic moments from the Materials Project Trajectory Dataset, which consists of over 10 years of density functional theory calculations of more than 1.5 million inorganic structures. The explicit inclusion of magnetic moments enables CHGNet to learn and accurately represent the orbital occupancy of electrons, enhancing its capability to describe both atomic and electronic degrees of freedom. We demonstrate several applications of CHGNet in solid-state materials, including charge-informed molecular dynamics in Li x MnO 2, the finite temperature phase diagram for Li x FePO 4 and Li diffusion in garnet conductors. We highlight the significance of charge information for capturing appropriate chemistry and provide insights into ionic systems with additional electronic degrees of freedom that cannot be observed by previous MLIPs.",
       "date": "2023-09-14",
-      "citations": 1642,
+      "citations": 1645,
       "pdf_url": "https://www.nature.com/articles/s42256-023-00716-3.pdf",
       "url": "https://doi.org/10.1038/s42256-023-00716-3",
       "open_access": true,
@@ -38924,7 +38942,7 @@
       "authors_str": "Evan Walter Clark Spotte‐Smith; Orion Cohen; Samuel M. Blau; Jason M. Munro; Ruoxi Yang et al.",
       "abstract": "A new infrastructure for computed molecular properties, including a web app and API, is incorporated into the Materials Project, enabling the creation of a database currently containing over 170 000 molecules.",
       "date": "2023-08-10",
-      "citations": 40,
+      "citations": 41,
       "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2023/dd/d3dd00153a",
       "url": "https://doi.org/10.1039/d3dd00153a",
       "open_access": true,
@@ -39464,7 +39482,7 @@
       "authors_str": "Bing Huang; Guido Falk von Rudorff; O. Anatole von Lilienfeld",
       "abstract": "Density functional theory (DFT) plays a pivotal role in chemical and materials science because of its relatively high predictive power, applicability, versatility, and computational efficiency. We review recent progress in machine learning (ML) model developments, which have relied heavily on DFT for synthetic data generation and for the design of model architectures. The general relevance of these developments is placed in a broader context for chemical and materials sciences. DFT-based ML models have reached high efficiency, accuracy, scalability, and transferability and pave the way to the routine use of successful experimental planning software within self-driving laboratories.",
       "date": "2023-07-13",
-      "citations": 295,
+      "citations": 296,
       "pdf_url": "https://arxiv.org/pdf/2304.03272",
       "url": "https://doi.org/10.1126/science.abn3445",
       "open_access": true,
@@ -39496,7 +39514,7 @@
       "abstract": "Density-based representations of atomic environments that are invariant under Euclidean symmetries have become a widely used tool in the machine learning of interatomic potentials, broader data-driven atomistic modeling, and the visualization and analysis of material datasets. The standard mechanism used to incorporate chemical element information is to create separate densities for each element and form tensor products between them. This leads to a steep scaling in the size of the representation as the number of elements increases. Graph neural networks, which do not explicitly use density representations, escape this scaling by mapping the chemical element information into a fixed dimensional space in a learnable way. By exploiting symmetry, we recast this approach as tensor factorization of the standard neighbour-density-based descriptors and, using a new notation, identify connections to existing compression algorithms. In doing so, we form compact tensor-reduced representation of the local atomic environment whose size does not depend on the number of chemical elements, is systematically convergable, and therefore remains applicable to a wide range of data analysis and regression tasks.",
       "date": "2023-07-13",
       "citations": 70,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevLett.131.028001",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevLett.131.028001",
       "url": "https://doi.org/10.1103/physrevlett.131.028001",
       "open_access": true,
       "group": "csanyi",
@@ -39645,7 +39663,7 @@
       "authors_str": "Qiang Sun; Nicholas J Oliveira; Soonho Kwon; Sergiy I. Tyukhtenko; Jason Jianxin Guo et al.",
       "abstract": "",
       "date": "2023-07-06",
-      "citations": 354,
+      "citations": 355,
       "pdf_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/644b2f910d87b493e3676f6c/original/understanding-hydrogen-electrocatalysis-by-probing-the-hydrogen-bond-network-of-water-at-the-electrified-pt-solution-interface.pdf",
       "url": "https://doi.org/10.1038/s41560-023-01302-y",
       "open_access": true,
@@ -40601,7 +40619,7 @@
       "authors_str": "Yi Ru Wang; Yuchi Zhao; Haoping Xu; Sagi Eppel; Alán Aspuru‐Guzik et al.",
       "abstract": "Transparent object perception is a crucial skill for applications such as robot manipulation in household and laboratory settings. Existing methods utilize RGB-D or stereo inputs to handle a subset of perception tasks including depth and pose estimation. However transparent object perception remains to be an open problem. In this paper, we forgo the unreliable depth map from RGB-D sensors and extend the stereo based method. Our proposed method, MVTrans, is an end-to-end multi-view architecture with multiple perception capabilities, including depth estimation, segmentation, and pose estimation. Additionally, we establish a novel procedural photo-realistic dataset generation pipeline and create a large-scale transparent object detection dataset, Syn-TODD, which is suitable for training networks with all three modalities, RGB-D, stereo and multi-view RGB. https://ac-rad.github.io/MVTrans/",
       "date": "2023-05-29",
-      "citations": 57,
+      "citations": 58,
       "pdf_url": "https://arxiv.org/pdf/2302.11683",
       "url": "https://doi.org/10.1109/icra48891.2023.10161089",
       "open_access": true,
@@ -40632,7 +40650,7 @@
       "authors_str": "Chang Li; Ryan Kingsbury; Arashdeep Singh Thind; Abhinandan Shyamsunder; Timothy T. Fister et al.",
       "abstract": "Two major challenges hinder the advance of aqueous zinc metal batteries for sustainable stationary storage: (1) achieving predominant Zn-ion (de)intercalation at the oxide cathode by suppressing adventitious proton co-intercalation and dissolution, and (2) simultaneously overcoming Zn dendrite growth at the anode that triggers parasitic electrolyte reactions. Here, we reveal the competition between Zn2+ vs proton intercalation chemistry of a typical oxide cathode using ex-situ/operando techniques, and alleviate side reactions by developing a cost-effective and non-flammable hybrid eutectic electrolyte. A fully hydrated Zn2+ solvation structure facilitates fast charge transfer at the solid/electrolyte interface, enabling dendrite-free Zn plating/stripping with a remarkably high average coulombic efficiency of 99.8% at commercially relevant areal capacities of 4 mAh cm-2 and function up to 1600 h at 8 mAh cm-2. By concurrently stabilizing Zn redox at both electrodes, we achieve a new benchmark in Zn-ion battery performance of 4 mAh cm-2 anode-free cells that retain 85% capacity over 100 cycles at 25 °C. Using this eutectic-design electrolyte, Zn | |Iodine full cells are further realized with 86% capacity retention over 2500 cycles. The approach represents a new avenue for long-duration energy storage.",
       "date": "2023-05-27",
-      "citations": 344,
+      "citations": 345,
       "pdf_url": "https://www.nature.com/articles/s41467-023-38460-2.pdf",
       "url": "https://doi.org/10.1038/s41467-023-38460-2",
       "open_access": true,
@@ -40843,7 +40861,7 @@
       "authors_str": "Mohsen Tamtaji; Shuguang Chen; Ziyang Hu; William A. Goddard; GuanHua Chen",
       "abstract": "We apply the machine learning (ML) tool to calculate the Gibbs free energy (Δ G ) of reaction intermediates rapidly and accurately as a guide for designing porphyrin- and graphene-supported single-atom catalysts (SACs) toward electrochemical reactions. Based on the 2105 DFT calculation data from the literature, we trained a support vector machine (SVR) algorithm. The hyperparameters were optimized using Bayesian optimization along with 10-fold cross-validation to avoid overfitting. Based on the Shapley Additive exPlanation (SHAP) and permutation methods, the feature importance analysis suggests that the most important parameters are the number of pyridinic nitrogen (Npy), the number of d electrons (θ d ), and the number of valence electrons of reaction intermediates. Inspired by this feature importance analysis and the Pearson correlation coefficient, we found a linear dependent, simple, and general descriptor (φ) to describe Δ G of reaction intermediates ( e.g ., Δ G OH* = 0.020φ – 2.190). Using the trained SVR algorithm, Δ G OH*, Δ G O*, Δ G OOH*, Δ G OO*, Δ G H*, Δ G COOH*, Δ G CO*, and Δ G N2* intermediates are predicted for the oxygen reduction reaction (ORR), the oxygen evolution reaction (OER), the hydrogen evolution reaction (HER), and the CO 2 reduction reaction (CO 2 RR). The SVR model predicts an ORR overpotential of 0.51 V and an HER overpotential of 0.22 V for FeN4-SAC. Moreover, we used the SVR algorithm for high-throughput screening of SACs, suggesting new SACs with low ORR overpotentials. This strategy provides a data-driven catalyst design method that significantly reduces the costs of DFT calculations while providing the means for designing SACs for electrocatalysis and beyond.",
       "date": "2023-05-19",
-      "citations": 57,
+      "citations": 58,
       "pdf_url": null,
       "url": "https://doi.org/10.1021/acs.jpcc.3c00765",
       "open_access": false,
@@ -42253,7 +42271,7 @@
       "authors_str": "Marta Skreta; Naruki Yoshikawa; Sebastian Arellano-Rubach; Zhi Ji; Lasse Bjørn Kristensen et al.",
       "abstract": "Generating low-level robot task plans from high-level natural language instructions remains a challenging problem. Although large language models have shown promising results in generating plans, the accuracy of the output remains unverified. Furthermore, the lack of domain-specific language data poses a limitation on the applicability of these models. In this paper, we propose CLAIRIFY, a novel approach that combines automatic iterative prompting with program verification to ensure programs written in data-scarce domain-specific language are syntactically valid and incorporate environment constraints. Our approach provides effective guidance to the language model on generating structured-like task plans by incorporating any errors as feedback, while the verifier ensures the syntactic accuracy of the generated plans. We demonstrate the effectiveness of CLAIRIFY in planning chemistry experiments by achieving state-of-the-art results. We also show that the generated plans can be executed on a real robot by integrating them with a task and motion planner.",
       "date": "2023-03-24",
-      "citations": 99,
+      "citations": 100,
       "pdf_url": "https://arxiv.org/pdf/2303.14100",
       "url": "http://arxiv.org/abs/2303.14100",
       "open_access": true,
@@ -42282,7 +42300,7 @@
       "abstract": "Conventional lithium-ion batteries, and many next-generation technologies, rely on organic electrolytes with multiple solvents to achieve the desired physicochemical and interfacial properties. The complex interplay between these properties can often be elucidated via the coordination environment of the cation. We develop a theory for the coordination shell of cations in nonaqueous solvent mixtures that can be applied with high fidelity, up to extremely high salt concentrations. Our theory can naturally explain simulation and experimental values of cation solvation in “classical” nonaqueous electrolytes. Moreover, we utilize our theory to understand general design principles of emerging classes of nonaqueous electrolyte mixtures, such as high entropy electrolytes. It is hoped that this theory provides a systematic framework to understand simulations and experiments that engineer the solvation structure and ionic associations of concentrated nonaqueous electrolytes.",
       "date": "2023-03-23",
       "citations": 27,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PRXEnergy.2.013007",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PRXEnergy.2.013007",
       "url": "https://doi.org/10.1103/prxenergy.2.013007",
       "open_access": true,
       "group": "kozinsky",
@@ -42394,7 +42412,7 @@
       "authors_str": "Selvaraj Seenivasan; Kyu In Shim; Chaesung Lim; Thangavel Kavinkumar; Amarnath T. Sivagurunathan et al.",
       "abstract": "Pseudo-capacitive negative electrodes remain a major bottleneck in the development of supercapacitor devices with high energy density because the electric double-layer capacitance of the negative electrodes does not match the pseudocapacitance of the corresponding positive electrodes. In the present study, a strategically improved Ni-Co-Mo sulfide is demonstrated to be a promising candidate for high energy density supercapattery devices due to its sustained pseudocapacitive charge storage mechanism. The pseudocapacitive behavior is enhanced when operating under a high current through the addition of a classical Schottky junction next to the electrode-electrolyte interface using atomic layer deposition. The Schottky junction accelerates and decelerates the diffusion of OH‒/K+ ions during the charging and discharging processes, respectively, to improve the pseudocapacitive behavior. The resulting pseudocapacitive negative electrodes exhibits a specific capacity of 2,114 C g-1 at 2 A g-1 matches almost that of the positive electrode's 2,795 C g-1 at 3 A g-1. As a result, with the equivalent contribution from the positive and negative electrodes, an energy density of 236.1 Wh kg-1 is achieved at a power density of 921.9 W kg-1 with a total active mass of 15 mg cm-2. This strategy demonstrates the possibility of producing supercapacitors that adapt well to the supercapattery zone of a Ragone plot and that are equal to batteries in terms of energy density, thus, offering a route for further advances in electrochemical energy storage and conversion processes.",
       "date": "2023-03-10",
-      "citations": 130,
+      "citations": 132,
       "pdf_url": "https://link.springer.com/content/pdf/10.1007/s40820-023-01016-6.pdf",
       "url": "https://doi.org/10.1007/s40820-023-01016-6",
       "open_access": true,
@@ -44016,7 +44034,7 @@
       "authors_str": "Mohsen Tamtaji; Qiuming Peng; Tongchao Liu; Xue Zhao; Zhihang Xu et al.",
       "abstract": "",
       "date": "2023-01-18",
-      "citations": 80,
+      "citations": 81,
       "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S221128552300054X",
       "url": "https://doi.org/10.1016/j.nanoen.2023.108218",
       "open_access": true,
@@ -44331,7 +44349,7 @@
       "authors_str": "Pauric Bannigan; Zeqing Bao; Riley J. Hickman; Matteo Aldeghi; Florian Häse et al.",
       "abstract": "Long-acting injectables are considered one of the most promising therapeutic strategies for the treatment of chronic diseases as they can afford improved therapeutic efficacy, safety, and patient compliance. The use of polymer materials in such a drug formulation strategy can offer unparalleled diversity owing to the ability to synthesize materials with a wide range of properties. However, the interplay between multiple parameters, including the physicochemical properties of the drug and polymer, make it very difficult to intuitively predict the performance of these systems. This necessitates the development and characterization of a wide array of formulation candidates through extensive and time-consuming in vitro experimentation. Machine learning is enabling leap-step advances in a number of fields including drug discovery and materials science. The current study takes a critical step towards data-driven drug formulation development with an emphasis on long-acting injectables. Here we show that machine learning algorithms can be used to predict experimental drug release from these advanced drug delivery systems. We also demonstrate that these trained models can be used to guide the design of new long acting injectables. The implementation of the described data-driven approach has the potential to reduce the time and cost associated with drug formulation development.",
       "date": "2023-01-10",
-      "citations": 310,
+      "citations": 312,
       "pdf_url": "https://www.nature.com/articles/s41467-022-35343-w.pdf",
       "url": "https://doi.org/10.1038/s41467-022-35343-w",
       "open_access": true,
@@ -46006,7 +46024,7 @@
       "authors_str": "Chi Chen; Shyue Ping Ong",
       "abstract": "Interatomic potentials (IAPs), which describe the potential energy surface of a collection of atoms, are a fundamental input for atomistic simulations. However, existing IAPs are either fitted to narrow chemistries or too inaccurate for general applications. Here, we report a universal IAP for materials based on graph neural networks with three-body interactions (M3GNet). The M3GNet IAP was trained on the massive database of structural relaxations performed by the Materials Project over the past 10 years and has broad applications in structural relaxation, dynamic simulations and property prediction of materials across diverse chemical spaces. About 1.8 million potentially stable materials were identified from a screening of 31 million hypothetical crystal structures, demonstrating a machine learning-accelerated pathway to the discovery of synthesizable materials with exceptional properties.",
       "date": "2022-11-28",
-      "citations": 1530,
+      "citations": 1535,
       "pdf_url": "https://www.researchsquare.com/article/rs-1348213/latest.pdf",
       "url": "https://doi.org/10.1038/s43588-022-00349-3",
       "open_access": true,
@@ -46313,7 +46331,7 @@
       "abstract": "Semilocal interactions, induced by collaborative electronic relaxations, are captured by the multilayer extension of the atomic cluster expansion, thereby providing a physically transparent, accurate, and transferable machine-learning interatomic potential.",
       "date": "2022-11-01",
       "citations": 40,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevResearch.4.L042019",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevResearch.4.L042019",
       "url": "https://doi.org/10.1103/physrevresearch.4.l042019",
       "open_access": true,
       "group": "csanyi",
@@ -46713,7 +46731,7 @@
       "abstract": "The cluster expansion (CE) method has seen continuous and increasing use in the study of configuration-dependent properties of crystalline materials. The original development of the CE method along with the underlying mathematical formalism and assumptions was focused on the study of metallic alloys. Since then the methodology has been actively and successfully used in the study of ionic materials as well. In this work, we present a cohesive reformulation of the mathematical formalism underlying the CE method based on a synthesis of its original formulation, several additions and extensions that have been proposed since, and a revised representation of its constituent mathematical objects. We then proceed to describe some of the formal implications of using the methodology for charge-neutral configurations in ionic systems. In particular, we discuss the reduction of the size of configuration spaces and the resulting linear dependencies that arise among correlation functions that span the larger unconstrained configuration space. Additionally, we explore the effects of long-range electrostatic interactions. We also demonstrate how the previously proposed use of a point electrostatic term successfully accounts for the majority of the longer-range electrostatic interactions, and leaves the cluster expansion terms to capture mostly short-range interactions. Finally, we present and discuss a variety of recently developed methodologies, including training structure selection, oxidation state assignment, structure mapping, and regression algorithms, that are necessary to address these formal mathematical notions for a practical implementation of the CE method in the study of multicomponent ionic materials.",
       "date": "2022-10-12",
       "citations": 62,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevB.106.144202",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevB.106.144202",
       "url": "https://doi.org/10.1103/physrevb.106.144202",
       "open_access": true,
       "group": "ceder",
@@ -47047,7 +47065,7 @@
         "Gerbrand Ceder"
       ],
       "authors_str": "Luis Barroso-Luque; Julia H. Yang; Fengyu Xie; Tina Chen; Ronald L. Kam et al.",
-      "abstract": "The growing research focus on multi-principal element materials-spanning a variety of applications, such as electrochemical (Lun et al., 2020), structural (George et al., 2019), semiconductor, thermoelectric, magnetic, and superconducting (Gao et al., 2018) materials-necessitates the development of computational methodology capable of resolving details of atomic configuration and resulting thermodynamic properties.The cluster expansion (CE) method is a formal and effective way to construct functions of atomic configuration by coarse-graining materials properties, such as formation energies, in terms of species occupancy lattice models (Sanchez et al., 1984).The cluster expansion method coupled with Monte Carlo sampling (CE-MC) is an established and effective way to resolve atomic details underlying important thermodynamic properties (Van der Ven et al., 2018).",
+      "abstract": "The growing research focus on multi-principal element materials-spanning a variety of applications, such as electrochemical (Lun et al., 2020), structural (George et al., 2019), semiconductor, thermoelectric, magnetic, and superconducting (Gao et al., 2018) materials-necessitates the development of computational methodology capable of resolving details of atomic configuration and resulting thermodynamic properties. The cluster expansion (CE) method is a formal and effective way to construct functions of atomic configuration by coarse-graining materials properties, such as formation energies, in terms of species occupancy lattice models (Sanchez et al., 1984). The cluster expansion method coupled with Monte Carlo sampling (CE-MC) is an established and effective way to resolve atomic details underlying important thermodynamic properties (Van der Ven et al., 2018).",
       "date": "2022-09-29",
       "citations": 41,
       "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.04504.pdf",
@@ -47232,7 +47250,7 @@
       "authors_str": "Manuel Cordova; Edgar A. Engel; Artur Stefaniuk; Federico M. Paruzzo; Albert Hofstetter et al.",
       "abstract": "Nuclear magnetic resonance (NMR) chemical shifts are a direct probe of local atomic environments and can be used to determine the structure of solid materials. However, the substantial computational cost required to predict accurate chemical shifts is a key bottleneck for NMR crystallography. We recently introduced ShiftML, a machine-learning model of chemical shifts in molecular solids, trained on minimum-energy geometries of materials composed of C, H, N, O, and S that provides rapid chemical shift predictions with density functional theory (DFT) accuracy. Here, we extend the capabilities of ShiftML to predict chemical shifts for both finite temperature structures and more chemically diverse compounds, while retaining the same speed and accuracy. For a benchmark set of 13 molecular solids, we find a root-mean-squared error of 0.47 ppm with respect to experiment for 1H shift predictions (compared to 0.35 ppm for explicit DFT calculations), while reducing the computational cost by over four orders of magnitude.",
       "date": "2022-09-23",
-      "citations": 94,
+      "citations": 95,
       "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jpcc.2c03854",
       "url": "https://doi.org/10.1021/acs.jpcc.2c03854",
       "open_access": true,
@@ -47324,7 +47342,7 @@
       "abstract": "Near-term quantum computation holds potential across multiple application domains. However, imperfect preparation and evolution of states due to algorithmic and experimental shortcomings, characteristic in the near-term implementation, would typically result in measurement outcomes deviating from the ideal setting. It is thus crucial for any near-term application to quantify and bound these output errors. We address this need by deriving robustness intervals which are guaranteed to contain the output in the ideal setting. The first type of interval is based on formulating robustness bounds as semidefinite programs, and uses only the first moment and the fidelity to the ideal state. Furthermore, we consider higher statistical moments of the observable and generalize bounds for pure states based on the non-negativity of Gram matrices to mixed states, thus enabling their applicability in the NISQ era where noisy scenarios are prevalent. Finally, we demonstrate our results in the context of the variational quantum eigensolver (VQE) on noisy and noiseless simulations.",
       "date": "2022-09-19",
       "citations": 12,
-      "pdf_url": "http://link.aps.org/pdf/10.1103/PhysRevResearch.4.033217",
+      "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevResearch.4.033217",
       "url": "https://doi.org/10.1103/physrevresearch.4.033217",
       "open_access": true,
       "group": "aspuruguzik",
@@ -47420,7 +47438,7 @@
       "authors_str": "Ryan Kingsbury; Andrew Rosen; Ayush S. Gupta; Jason M. Munro; Shyue Ping Ong et al.",
       "abstract": "Computational materials discovery efforts are enabled by large databases of properties derived from high-throughput density functional theory (DFT), which now contain millions of calculations at the generalized gradient approximation (GGA) level of theory. It is now feasible to carry out high-throughput calculations using more accurate methods, such as meta-GGA DFT; however recomputing an entire database with a higher-fidelity method would not effectively leverage the enormous investment of computational resources embodied in existing (GGA) calculations. Instead, we propose here a general procedure by which higher-fidelity, low-coverage calculations (e.g., meta-GGA calculations for selected chemical systems) can be combined with lower-fidelity, high-coverage calculations (e.g., an existing database of GGA calculations) in a robust and scalable manner. We then use legacy PBE(+ U) GGA calculations and new r 2 SCAN meta-GGA calculations from the Materials Project database to demonstrate that our scheme improves solid and aqueous phase stability predictions, and discuss practical considerations for its implementation.",
       "date": "2022-09-13",
-      "citations": 67,
+      "citations": 68,
       "pdf_url": "https://www.nature.com/articles/s41524-022-00881-w.pdf",
       "url": "https://doi.org/10.1038/s41524-022-00881-w",
       "open_access": true,
@@ -48359,6 +48377,41 @@
       "ccel": false
     },
     {
+      "source": "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)",
+      "openalex_id": "W4388349788",
+      "doi": "10.2172/2004452",
+      "title": "Manipulating the Speciation of Ca-Ion Electrolytes through the Addition of a Weakly Coordinating Calcium Salt to Enhance Calcium Metal Anode Performance.",
+      "authors": [
+        "Alan Taylor Landers",
+        "Julian Self",
+        "Scott McClary",
+        "David Jonathan Bazak",
+        "Kaining Duanmu",
+        "Daniel Martin Long",
+        "Keith J. Fritzsching",
+        "Vijayakumar Murugesan",
+        "Kristin Aslaug Persson",
+        "Nathan T. Hahn",
+        "Kevin R. Zavadil"
+      ],
+      "authors_str": "Alan Taylor Landers; Julian Self; Scott McClary; David Jonathan Bazak; Kaining Duanmu et al.",
+      "abstract": "Development of practical calcium-ion electrolytes has been limited 3 High temperature Ca plating and stripping from carbonate electrolytes Room temperature Ca plating and stripping from Ca(BH 4 ) 2 /THF Weakly Coordinating Ca Salts",
+      "date": "2022-08-01",
+      "citations": 0,
+      "pdf_url": "http://dx.doi.org/10.2172/2004452",
+      "url": "http://doi.org/10.2172/2004452",
+      "open_access": true,
+      "group": "persson",
+      "summary": "Development of practical calcium-ion electrolytes has been limited 3 High temperature Ca plating and stripping from carbonate electrolytes Room temperature Ca plating and stripping from Ca(BH 4 ) 2 /T",
+      "categories": [
+        "dft"
+      ],
+      "category": "dft",
+      "relevance": 50,
+      "relevance_reason": "",
+      "ccel": false
+    },
+    {
       "source": "Inorganic Chemistry",
       "openalex_id": "W4288036258",
       "doi": "10.1021/acs.inorgchem.2c01567",
@@ -49099,7 +49152,7 @@
       "authors_str": "Zuyun He; Jinwoo Hwang; Zhiheng Gong; Mengzhen Zhou; Nian Zhang et al.",
       "abstract": "The redox center of transition metal oxides and hydroxides is generally considered to be the metal site. Interestingly, proton and oxygen in the lattice recently are found to be actively involved in the catalytic reactions, and critically determine the reactivity. Herein, taking glycerol electrooxidation reaction as the model reaction, we reveal systematically the impact of proton and oxygen anion (de)intercalation processes on the elementary steps. Combining density functional theory calculations and advanced spectroscopy techniques, we find that doping Co into Ni-hydroxide promotes the deintercalation of proton and oxygen anion from the catalyst surface. The oxygen vacancies formed in NiCo hydroxide during glycerol electrooxidation reaction increase d-band filling on Co sites, facilitating the charge transfer from catalyst surface to cleaved molecules during the 2nd C-C bond cleavage. Consequently, NiCo hydroxide exhibits enhanced glycerol electrooxidation activity, with a current density of 100 mA/cm2 at 1.35 V and a formate selectivity of 94.3%.",
       "date": "2022-06-30",
-      "citations": 332,
+      "citations": 333,
       "pdf_url": "https://www.nature.com/articles/s41467-022-31484-0.pdf",
       "url": "https://doi.org/10.1038/s41467-022-31484-0",
       "open_access": true,
@@ -49373,7 +49426,7 @@
       "authors_str": "Beverly Fu; Azadeh Nazemi; Benjamin J. Levin; Zhongyue John Yang; Heather J. Kulik et al.",
       "abstract": "Gut microbial decarboxylation of amino acid-derived arylacetates is a chemically challenging enzymatic transformation which generates small molecules that impact host physiology. The glycyl radical enzyme (GRE) indoleacetate decarboxylase from Olsenella uli (Ou IAD) performs the non-oxidative radical decarboxylation of indole-3-acetate (I3A) to yield skatole, a disease-associated metabolite produced in the guts of swine and ruminants. Despite the importance of IAD, our understanding of its mechanism is limited. Here, we characterize the mechanism of Ou IAD, evaluating previously proposed hypotheses of: (1) a Kolbe-type decarboxylation reaction involving an initial 1-e- oxidation of the carboxylate of I3A or (2) a hydrogen atom abstraction from the α-carbon of I3A to generate an initial carbon-centered radical. Site-directed mutagenesis, kinetic isotope effect experiments, analysis of reactions performed in D2O, and computational modeling are consistent with a mechanism involving initial hydrogen atom transfer. This finding expands the types of radical mechanisms employed by GRE decarboxylases and non-oxidative decarboxylases, more broadly. Elucidating the mechanism of IAD decarboxylation enhances our understanding of radical enzymes and may inform downstream efforts to modulate this disease-associated metabolism.",
       "date": "2022-06-15",
-      "citations": 19,
+      "citations": 20,
       "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/jacs.1c13580",
       "url": "https://doi.org/10.1021/jacs.1c13580",
       "open_access": true,
